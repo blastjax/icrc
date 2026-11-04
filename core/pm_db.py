@@ -761,15 +761,28 @@ def list_progress_weeks(project_id: str) -> list[dict]:
 
 
 def create_progress_week(project_id: str, label: str = "") -> dict:
+    """Starts the new week as a copy of the previous week's entries — they're
+    cumulative-to-date, so last week's figures are the natural baseline."""
     with _connect() as conn:
-        position = conn.execute(
-            "SELECT COALESCE(MAX(position), -1) + 1 FROM progress_weeks WHERE project_id = ?", (project_id,)
-        ).fetchone()[0]
+        prev = conn.execute(
+            "SELECT id, position FROM progress_weeks WHERE project_id = ? ORDER BY position DESC LIMIT 1",
+            (project_id,),
+        ).fetchone()
+        position = prev["position"] + 1 if prev else 0
         week = {"id": uuid.uuid4().hex, "project_id": project_id, "label": label, "position": position}
         conn.execute(
             "INSERT INTO progress_weeks (id, project_id, label, position) VALUES (?, ?, ?, ?)",
             (week["id"], week["project_id"], week["label"], week["position"]),
         )
+        if prev:
+            entries = conn.execute(
+                "SELECT item_id, progress_percent FROM progress_entries WHERE week_id = ?", (prev["id"],)
+            ).fetchall()
+            for entry in entries:
+                conn.execute(
+                    "INSERT INTO progress_entries (id, item_id, week_id, progress_percent) VALUES (?, ?, ?, ?)",
+                    (uuid.uuid4().hex, entry["item_id"], week["id"], entry["progress_percent"]),
+                )
         return week
 
 

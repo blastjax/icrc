@@ -561,10 +561,18 @@
 
   async function addWeek() {
     try {
+      const prev = latestWeek();
       const week = await api(`/api/progress/projects/${PROJECT_ID}/weeks`, {
         method: "POST",
         body: JSON.stringify({ label: "" }),
       });
+      // The server seeds the new week with a copy of the previous week's
+      // entries (see create_progress_week); mirror that locally.
+      if (prev) {
+        items.forEach((item) => {
+          if (item.entries && prev.id in item.entries) item.entries[week.id] = item.entries[prev.id];
+        });
+      }
       weeks.push(week);
       renderHead();
       renderBody();
@@ -619,7 +627,7 @@
     }
 
     tr.appendChild(document.createElement("td")); // actions placeholder (empty until editing)
-    tr.ondblclick = () => startEditItem(tr, item);
+    tr.ondblclick = (e) => startEditItem(tr, item, e.target.closest("td"));
   }
 
   // Moves `tr` to `item`'s current alphabetical slot among the other rows,
@@ -635,8 +643,11 @@
     }
   }
 
-  function startEditItem(tr, item) {
+  // `clickedTd` is the read-only cell that was double-clicked, if any; its
+  // column's input gets focus (the edit row keeps the same column order).
+  function startEditItem(tr, item, clickedTd) {
     if (tr.classList.contains("pt-editing")) return;
+    const clickedCol = [...tr.children].indexOf(clickedTd);
     tr.innerHTML = "";
     tr.classList.add("pt-editing");
 
@@ -834,8 +845,10 @@
       }
     });
 
-    codeInput.focus();
-    codeInput.select();
+    const clickedCell = tr.children[clickedCol];
+    const focusInput = (clickedCell && clickedCell.querySelector("input")) || codeInput;
+    focusInput.focus();
+    focusInput.select();
   }
 
   function createItemRow(item) {
