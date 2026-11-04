@@ -1319,12 +1319,24 @@ a.btn-secondary {
   padding: 4px 2px;
 }
 
-.pt-week-delete {
+.pt-week-delete,
+.pt-week-hide {
   margin-top: 4px;
   display: block;
 }
 
+.pt-week-hide {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 2px;
+}
+
 .pt-week-delete:hover,
+.pt-week-hide:hover,
 .pt-row-delete:hover {
   text-decoration: underline;
 }

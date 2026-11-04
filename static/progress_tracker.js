@@ -50,6 +50,7 @@
   const addSubcategoryBtn = document.getElementById("pt-add-subcategory-btn");
   const addItemBtn = document.getElementById("pt-add-item-btn");
   const addWeekBtn = document.getElementById("pt-add-week-btn");
+  const showAllWeeksBtn = document.getElementById("pt-show-all-weeks-btn");
   const importBtn = document.getElementById("pt-import-btn");
   const importInput = document.getElementById("pt-import-input");
   const deleteProjectBtn = document.getElementById("pt-delete-project-btn");
@@ -63,6 +64,40 @@
 
   let weeks = [];
   let items = [];
+
+  // Hidden week columns are a per-viewer view preference (localStorage), not
+  // data — totals and cards still count every week. Every week cell carries
+  // data-week-id and one generated <style> hides the hidden ones, so hiding/
+  // showing never re-renders the table (which would wipe a row mid-edit).
+  const HIDDEN_WEEKS_KEY = `pt-hidden-weeks-${PROJECT_ID}`;
+  const hiddenWeeksStyle = document.head.appendChild(document.createElement("style"));
+  let hiddenWeeks = new Set();
+  try {
+    hiddenWeeks = new Set(JSON.parse(localStorage.getItem(HIDDEN_WEEKS_KEY)) || []);
+  } catch (err) {
+    // storage blocked or corrupt: start with every week shown
+  }
+
+  function applyHiddenWeeks() {
+    // Drops ids of weeks that no longer exist (deleted, or replaced by an import).
+    hiddenWeeks = new Set(weeks.map((w) => w.id).filter((id) => hiddenWeeks.has(id)));
+    hiddenWeeksStyle.textContent = [...hiddenWeeks]
+      .map((id) => `[data-week-id="${id}"] { display: none; }`)
+      .join("\n");
+    showAllWeeksBtn.hidden = hiddenWeeks.size === 0;
+    showAllWeeksBtn.textContent = `Show all weeks (${hiddenWeeks.size} hidden)`;
+    try {
+      localStorage.setItem(HIDDEN_WEEKS_KEY, JSON.stringify([...hiddenWeeks]));
+    } catch (err) {
+      // storage blocked: hiding still works for this page view
+    }
+  }
+
+  function weekTd(week, tag = "td") {
+    const el = document.createElement(tag);
+    el.dataset.weekId = week.id;
+    return el;
+  }
 
   async function api(url, options) {
     const res = await fetch(url, {
@@ -184,7 +219,7 @@
     footRow.appendChild(costTd);
 
     weeks.forEach((week) => {
-      const td = document.createElement("td");
+      const td = weekTd(week);
       td.className = "pt-total-value";
       td.textContent = formatTotal(computeWeekTotal(week));
       footRow.appendChild(td);
@@ -456,7 +491,7 @@
       <th class="pt-col-cost">% Project Cost</th>
     `;
     weeks.forEach((week) => {
-      const th = document.createElement("th");
+      const th = weekTd(week, "th");
       th.className = "pt-col-week";
       renderWeekHead(th, week);
       headRow.appendChild(th);
@@ -495,8 +530,14 @@
     deleteBtn.className = "pt-week-delete";
     deleteBtn.textContent = "Delete week";
 
+    const hideBtn = document.createElement("button");
+    hideBtn.type = "button";
+    hideBtn.className = "pt-week-hide";
+    hideBtn.textContent = "Hide week";
+
     th.appendChild(titleEl);
     th.appendChild(input);
+    th.appendChild(hideBtn);
     th.appendChild(deleteBtn);
 
     let settled = false;
@@ -538,6 +579,12 @@
       } else if (e.key === "Escape") {
         cancel();
       }
+    });
+
+    hideBtn.addEventListener("click", () => {
+      commit();
+      hiddenWeeks.add(week.id);
+      applyHiddenWeeks();
     });
 
     deleteBtn.addEventListener("click", async () => {
@@ -612,7 +659,7 @@
       tr.appendChild(costTd);
 
       weeks.forEach((week) => {
-        const td = document.createElement("td");
+        const td = weekTd(week);
         const rawEl = document.createElement("span");
         rawEl.className = "pt-week-raw";
         rawEl.textContent = formatNumber(item.entries ? item.entries[week.id] : 0);
@@ -623,7 +670,7 @@
       tr.appendChild(document.createElement("td"));
       tr.appendChild(document.createElement("td"));
       tr.appendChild(document.createElement("td"));
-      weeks.forEach(() => tr.appendChild(document.createElement("td")));
+      weeks.forEach((week) => tr.appendChild(weekTd(week)));
     }
 
     tr.appendChild(document.createElement("td")); // actions placeholder (empty until editing)
@@ -718,7 +765,7 @@
           weekInputs[week.id] = input;
           const wrap = buildWeekCell(input, computeWeekContribution(item, week));
           weekCellWraps[week.id] = wrap;
-          const td = document.createElement("td");
+          const td = weekTd(week);
           td.appendChild(wrap);
           tr.insertBefore(td, actionsTd);
           levelCells.push(td);
@@ -747,11 +794,11 @@
         [unitInput, qtyInput, costInput, ...Object.values(weekInputs)].forEach(bindEnterEscape);
         recomputeWeighted();
       } else {
-        for (let i = 0; i < 3 + weeks.length; i++) {
-          const td = document.createElement("td");
+        const blanks = [0, 1, 2].map(() => document.createElement("td")).concat(weeks.map((week) => weekTd(week)));
+        blanks.forEach((td) => {
           tr.insertBefore(td, actionsTd);
           levelCells.push(td);
-        }
+        });
       }
     }
 
@@ -911,6 +958,10 @@
   addSubcategoryBtn.addEventListener("click", () => addItem(LEVEL_SUBCATEGORY));
   addItemBtn.addEventListener("click", () => addItem(LEVEL_ITEM));
   addWeekBtn.addEventListener("click", addWeek);
+  showAllWeeksBtn.addEventListener("click", () => {
+    hiddenWeeks.clear();
+    applyHiddenWeeks();
+  });
 
   // ---- Export PDF ----
   // Asks which weeks to include (all checked by default) before downloading.
@@ -1068,6 +1119,7 @@
     renderHead();
     renderBody();
     renderFoot();
+    applyHiddenWeeks();
   }
 
   init();

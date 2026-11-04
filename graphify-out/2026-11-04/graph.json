@@ -22,8 +22,8 @@
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 18,
-      "community_name": "_PooledConnection",
+      "community": 1,
+      "community_name": "pm_db.py",
       "file_type": "code",
       "norm_label": "_pooledconnection",
       "source_file": "core/pm_db.py",
@@ -65,7 +65,7 @@
       "file_type": "code",
       "norm_label": "additem()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L880"
+      "source_location": "L893"
     },
     {
       "id": "static_progress_tracker_addweek",
@@ -137,7 +137,7 @@
       "file_type": "code",
       "norm_label": "closepdfmodal()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L935"
+      "source_location": "L948"
     },
     {
       "id": "static_progress_tracker_closesubcategorymodal",
@@ -173,7 +173,7 @@
       "file_type": "code",
       "norm_label": "comparecodes()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L858"
+      "source_location": "L871"
     },
     {
       "id": "static_progress_tracker_computecardgroups",
@@ -245,7 +245,7 @@
       "file_type": "code",
       "norm_label": "createitemrow()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L841"
+      "source_location": "L854"
     },
     {
       "id": "static_progress_tracker_descplaceholderfor",
@@ -305,7 +305,7 @@
       "file_type": "code",
       "norm_label": "init()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1044"
+      "source_location": "L1057"
     },
     {
       "id": "static_progress_tracker_jumptorow",
@@ -353,7 +353,7 @@
       "file_type": "code",
       "norm_label": "openpdfmodal()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L917"
+      "source_location": "L930"
     },
     {
       "id": "static_progress_tracker_opensubcategorymodal",
@@ -389,7 +389,7 @@
       "file_type": "code",
       "norm_label": "pdfweekboxes()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L905"
+      "source_location": "L918"
     },
     {
       "id": "static_progress_tracker_renderbody",
@@ -401,7 +401,7 @@
       "file_type": "code",
       "norm_label": "renderbody()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L848"
+      "source_location": "L861"
     },
     {
       "id": "static_progress_tracker_rendercards",
@@ -473,7 +473,7 @@
       "file_type": "code",
       "norm_label": "renderreadrow()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L581"
+      "source_location": "L589"
     },
     {
       "id": "static_progress_tracker_renderweekhead",
@@ -497,7 +497,7 @@
       "file_type": "code",
       "norm_label": "repositionrow()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L629"
+      "source_location": "L637"
     },
     {
       "id": "static_progress_tracker_rowclassfor",
@@ -533,7 +533,7 @@
       "file_type": "code",
       "norm_label": "sortitems()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L876"
+      "source_location": "L889"
     },
     {
       "id": "static_progress_tracker_startedititem",
@@ -545,7 +545,7 @@
       "file_type": "code",
       "norm_label": "startedititem()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L638"
+      "source_location": "L648"
     },
     {
       "id": "static_progress_tracker_startedititem_bindenterescape",
@@ -557,7 +557,7 @@
       "file_type": "code",
       "norm_label": "bindenterescape()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L747"
+      "source_location": "L758"
     },
     {
       "id": "static_progress_tracker_startedititem_buildlevelcells",
@@ -569,7 +569,7 @@
       "file_type": "code",
       "norm_label": "buildlevelcells()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L687"
+      "source_location": "L698"
     },
     {
       "id": "static_progress_tracker_starteditprojecttitle",
@@ -581,7 +581,7 @@
       "file_type": "code",
       "norm_label": "starteditprojecttitle()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L992"
+      "source_location": "L1005"
     },
     {
       "id": "static_progress_tracker_starteditweek",
@@ -605,7 +605,7 @@
       "file_type": "code",
       "norm_label": "syncpdfcontrols()",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L909"
+      "source_location": "L922"
     },
     {
       "id": "static_progress_tracker_watchoutsideclick",
@@ -656,30 +656,6 @@
       "source_location": "L103"
     },
     {
-      "id": "app_api_create_column",
-      "label": "api_create_column()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "pm_db.py",
-      "file_type": "code",
-      "norm_label": "api_create_column()",
-      "source_file": "app.py",
-      "source_location": "L169"
-    },
-    {
-      "id": "app_api_update_progress_item",
-      "label": "api_update_progress_item()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "pm_db.py",
-      "file_type": "code",
-      "norm_label": "api_update_progress_item()",
-      "source_file": "app.py",
-      "source_location": "L495"
-    },
-    {
       "id": "core_pm_db_attach_custom_fields",
       "label": "_attach_custom_fields()",
       "_callable": true,
@@ -701,7 +677,19 @@
       "file_type": "code",
       "norm_label": "_attach_progress_entries()",
       "source_file": "core/pm_db.py",
-      "source_location": "L791"
+      "source_location": "L804"
+    },
+    {
+      "id": "core_pm_db_checkout",
+      "label": "_checkout()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "_checkout()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L211"
     },
     {
       "id": "core_pm_db_conn_commit",
@@ -716,16 +704,28 @@
       "source_location": "L95"
     },
     {
-      "id": "core_pm_db_conn_execute",
-      "label": ".execute()",
+      "id": "core_pm_db_conn_init",
+      "label": ".__init__()",
       "_callable": true,
       "_origin": "ast",
       "community": 1,
       "community_name": "pm_db.py",
       "file_type": "code",
-      "norm_label": ".execute()",
+      "norm_label": ".__init__()",
       "source_file": "core/pm_db.py",
-      "source_location": "L92"
+      "source_location": "L89"
+    },
+    {
+      "id": "core_pm_db_connect",
+      "label": "_connect()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "_connect()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L226"
     },
     {
       "id": "core_pm_db_create_column",
@@ -740,6 +740,78 @@
       "source_location": "L320"
     },
     {
+      "id": "core_pm_db_create_custom_field",
+      "label": "create_custom_field()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_custom_field()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L484"
+    },
+    {
+      "id": "core_pm_db_create_field_row",
+      "label": "create_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_field_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L514"
+    },
+    {
+      "id": "core_pm_db_create_payment_row",
+      "label": "create_payment_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_payment_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L562"
+    },
+    {
+      "id": "core_pm_db_create_progress_item",
+      "label": "create_progress_item()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_progress_item()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L846"
+    },
+    {
+      "id": "core_pm_db_create_progress_project",
+      "label": "create_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_progress_project()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L676"
+    },
+    {
+      "id": "core_pm_db_create_progress_week",
+      "label": "create_progress_week()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "create_progress_week()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L763"
+    },
+    {
       "id": "core_pm_db_create_task",
       "label": "create_task()",
       "_callable": true,
@@ -750,6 +822,102 @@
       "norm_label": "create_task()",
       "source_file": "core/pm_db.py",
       "source_location": "L344"
+    },
+    {
+      "id": "core_pm_db_delete_column",
+      "label": "delete_column()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_column()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L296"
+    },
+    {
+      "id": "core_pm_db_delete_custom_field",
+      "label": "delete_custom_field()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_custom_field()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L507"
+    },
+    {
+      "id": "core_pm_db_delete_field_row",
+      "label": "delete_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_field_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L548"
+    },
+    {
+      "id": "core_pm_db_delete_payment_row",
+      "label": "delete_payment_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_payment_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L625"
+    },
+    {
+      "id": "core_pm_db_delete_progress_item",
+      "label": "delete_progress_item()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_progress_item()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L902"
+    },
+    {
+      "id": "core_pm_db_delete_progress_project",
+      "label": "delete_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_progress_project()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L691"
+    },
+    {
+      "id": "core_pm_db_delete_progress_week",
+      "label": "delete_progress_week()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_progress_week()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L797"
+    },
+    {
+      "id": "core_pm_db_delete_task",
+      "label": "delete_task()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "delete_task()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L473"
     },
     {
       "id": "core_pm_db_duplicate_task",
@@ -764,6 +932,18 @@
       "source_location": "L411"
     },
     {
+      "id": "core_pm_db_init_db",
+      "label": "init_db()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "init_db()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L99"
+    },
+    {
       "id": "core_pm_db_insert_task",
       "label": "_insert_task()",
       "_callable": true,
@@ -774,6 +954,42 @@
       "norm_label": "_insert_task()",
       "source_file": "core/pm_db.py",
       "source_location": "L239"
+    },
+    {
+      "id": "core_pm_db_list_columns",
+      "label": "list_columns()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "list_columns()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L282"
+    },
+    {
+      "id": "core_pm_db_list_payment_rows",
+      "label": "list_payment_rows()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "list_payment_rows()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L554"
+    },
+    {
+      "id": "core_pm_db_list_progress_projects",
+      "label": "list_progress_projects()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "list_progress_projects()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L631"
     },
     {
       "id": "core_pm_db_list_tasks",
@@ -788,6 +1004,30 @@
       "source_location": "L338"
     },
     {
+      "id": "core_pm_db_natural_code_key",
+      "label": "_natural_code_key()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "_natural_code_key()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L815"
+    },
+    {
+      "id": "core_pm_db_pooledconnection_init",
+      "label": ".__init__()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": ".__init__()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L32"
+    },
+    {
       "id": "core_pm_db_relocate_task",
       "label": "_relocate_task()",
       "_callable": true,
@@ -798,6 +1038,66 @@
       "norm_label": "_relocate_task()",
       "source_file": "core/pm_db.py",
       "source_location": "L370"
+    },
+    {
+      "id": "core_pm_db_rename_column",
+      "label": "rename_column()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "rename_column()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L288"
+    },
+    {
+      "id": "core_pm_db_rename_custom_field",
+      "label": "rename_custom_field()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "rename_custom_field()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L499"
+    },
+    {
+      "id": "core_pm_db_rename_progress_project",
+      "label": "rename_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "rename_progress_project()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L683"
+    },
+    {
+      "id": "core_pm_db_rename_progress_week",
+      "label": "rename_progress_week()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "rename_progress_week()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L789"
+    },
+    {
+      "id": "core_pm_db_reorder_columns",
+      "label": "reorder_columns()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "reorder_columns()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L312"
     },
     {
       "id": "core_pm_db_reorder_task",
@@ -812,6 +1112,30 @@
       "source_location": "L396"
     },
     {
+      "id": "core_pm_db_replace_progress_data",
+      "label": "replace_progress_data()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "replace_progress_data()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L707"
+    },
+    {
+      "id": "core_pm_db_set_progress_entry",
+      "label": "set_progress_entry()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "set_progress_entry()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L909"
+    },
+    {
       "id": "core_pm_db_slugify",
       "label": "_slugify()",
       "_callable": true,
@@ -824,6 +1148,30 @@
       "source_location": "L307"
     },
     {
+      "id": "core_pm_db_update_field_row",
+      "label": "update_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "update_field_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L529"
+    },
+    {
+      "id": "core_pm_db_update_payment_row",
+      "label": "update_payment_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "update_payment_row()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L602"
+    },
+    {
       "id": "core_pm_db_update_progress_item",
       "label": "update_progress_item()",
       "_callable": true,
@@ -833,7 +1181,7 @@
       "file_type": "code",
       "norm_label": "update_progress_item()",
       "source_file": "core/pm_db.py",
-      "source_location": "L867"
+      "source_location": "L880"
     },
     {
       "id": "core_pm_db_update_task",
@@ -992,16 +1340,64 @@
       "source_location": "L23"
     },
     {
+      "id": "app_api_list_columns",
+      "label": "api_list_columns()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "get_or_set",
+      "file_type": "code",
+      "norm_label": "api_list_columns()",
+      "source_file": "app.py",
+      "source_location": "L164"
+    },
+    {
+      "id": "app_api_list_progress_projects",
+      "label": "api_list_progress_projects()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "get_or_set",
+      "file_type": "code",
+      "norm_label": "api_list_progress_projects()",
+      "source_file": "app.py",
+      "source_location": "L360"
+    },
+    {
+      "id": "app_api_list_tasks",
+      "label": "api_list_tasks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "get_or_set",
+      "file_type": "code",
+      "norm_label": "api_list_tasks()",
+      "source_file": "app.py",
+      "source_location": "L210"
+    },
+    {
       "id": "app_invalidate_cache_on_write",
       "label": "_invalidate_cache_on_write()",
       "_callable": true,
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "code",
       "norm_label": "_invalidate_cache_on_write()",
       "source_file": "app.py",
       "source_location": "L154"
+    },
+    {
+      "id": "core_cache_get_or_set",
+      "label": "get_or_set()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "get_or_set",
+      "file_type": "code",
+      "norm_label": "get_or_set()",
+      "source_file": "core/cache.py",
+      "source_location": "L18"
     },
     {
       "id": "core_cache_invalidate_all",
@@ -1009,7 +1405,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "code",
       "norm_label": "invalidate_all()",
       "source_file": "core/cache.py",
@@ -1064,12 +1460,60 @@
       "source_location": "L3"
     },
     {
+      "id": "app_app_dir",
+      "label": "app_dir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 15,
+      "community_name": "app_dir",
+      "file_type": "code",
+      "norm_label": "app_dir()",
+      "source_file": "app.py",
+      "source_location": "L27"
+    },
+    {
+      "id": "app_api_create_column",
+      "label": "api_create_column()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_create_column()",
+      "source_file": "app.py",
+      "source_location": "L169"
+    },
+    {
+      "id": "app_api_create_custom_field",
+      "label": "api_create_custom_field()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_create_custom_field()",
+      "source_file": "app.py",
+      "source_location": "L265"
+    },
+    {
+      "id": "app_api_create_field_row",
+      "label": "api_create_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_create_field_row()",
+      "source_file": "app.py",
+      "source_location": "L295"
+    },
+    {
       "id": "app_api_create_payment_row",
       "label": "api_create_payment_row()",
       "_callable": true,
       "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
+      "community": 16,
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_create_payment_row()",
       "source_file": "app.py",
@@ -1080,8 +1524,8 @@
       "label": "api_create_progress_item()",
       "_callable": true,
       "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
+      "community": 16,
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_create_progress_item()",
       "source_file": "app.py",
@@ -1092,216 +1536,12 @@
       "label": "api_create_progress_project()",
       "_callable": true,
       "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
+      "community": 16,
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_create_progress_project()",
       "source_file": "app.py",
       "source_location": "L365"
-    },
-    {
-      "id": "app_api_delete_custom_field",
-      "label": "api_delete_custom_field()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "api_delete_custom_field()",
-      "source_file": "app.py",
-      "source_location": "L289"
-    },
-    {
-      "id": "app_api_delete_payment_row",
-      "label": "api_delete_payment_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "api_delete_payment_row()",
-      "source_file": "app.py",
-      "source_location": "L354"
-    },
-    {
-      "id": "app_api_delete_progress_item",
-      "label": "api_delete_progress_item()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "api_delete_progress_item()",
-      "source_file": "app.py",
-      "source_location": "L512"
-    },
-    {
-      "id": "app_api_delete_progress_project",
-      "label": "api_delete_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "api_delete_progress_project()",
-      "source_file": "app.py",
-      "source_location": "L386"
-    },
-    {
-      "id": "app_api_delete_progress_week",
-      "label": "api_delete_progress_week()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "api_delete_progress_week()",
-      "source_file": "app.py",
-      "source_location": "L474"
-    },
-    {
-      "id": "core_pm_db_connect",
-      "label": "_connect()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "_connect()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L226"
-    },
-    {
-      "id": "core_pm_db_create_payment_row",
-      "label": "create_payment_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "create_payment_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L562"
-    },
-    {
-      "id": "core_pm_db_create_progress_item",
-      "label": "create_progress_item()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "create_progress_item()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L833"
-    },
-    {
-      "id": "core_pm_db_create_progress_project",
-      "label": "create_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "create_progress_project()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L676"
-    },
-    {
-      "id": "core_pm_db_delete_custom_field",
-      "label": "delete_custom_field()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "delete_custom_field()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L507"
-    },
-    {
-      "id": "core_pm_db_delete_payment_row",
-      "label": "delete_payment_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "delete_payment_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L625"
-    },
-    {
-      "id": "core_pm_db_delete_progress_item",
-      "label": "delete_progress_item()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "delete_progress_item()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L889"
-    },
-    {
-      "id": "core_pm_db_delete_progress_project",
-      "label": "delete_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "delete_progress_project()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L691"
-    },
-    {
-      "id": "core_pm_db_delete_progress_week",
-      "label": "delete_progress_week()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "delete_progress_week()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L784"
-    },
-    {
-      "id": "core_pm_db_init_db",
-      "label": "init_db()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "init_db()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L99"
-    },
-    {
-      "id": "core_pm_db_list_columns",
-      "label": "list_columns()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "list_columns()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L282"
-    },
-    {
-      "id": "core_pm_db_list_progress_projects",
-      "label": "list_progress_projects()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "code",
-      "norm_label": "list_progress_projects()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L631"
     },
     {
       "id": "app_api_create_progress_week",
@@ -1309,7 +1549,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_create_progress_week()",
       "source_file": "app.py",
@@ -1321,11 +1561,107 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_create_task()",
       "source_file": "app.py",
       "source_location": "L215"
+    },
+    {
+      "id": "app_api_delete_column",
+      "label": "api_delete_column()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_column()",
+      "source_file": "app.py",
+      "source_location": "L199"
+    },
+    {
+      "id": "app_api_delete_custom_field",
+      "label": "api_delete_custom_field()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_custom_field()",
+      "source_file": "app.py",
+      "source_location": "L289"
+    },
+    {
+      "id": "app_api_delete_field_row",
+      "label": "api_delete_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_field_row()",
+      "source_file": "app.py",
+      "source_location": "L316"
+    },
+    {
+      "id": "app_api_delete_payment_row",
+      "label": "api_delete_payment_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_payment_row()",
+      "source_file": "app.py",
+      "source_location": "L354"
+    },
+    {
+      "id": "app_api_delete_progress_item",
+      "label": "api_delete_progress_item()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_progress_item()",
+      "source_file": "app.py",
+      "source_location": "L512"
+    },
+    {
+      "id": "app_api_delete_progress_project",
+      "label": "api_delete_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_progress_project()",
+      "source_file": "app.py",
+      "source_location": "L386"
+    },
+    {
+      "id": "app_api_delete_progress_week",
+      "label": "api_delete_progress_week()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_progress_week()",
+      "source_file": "app.py",
+      "source_location": "L474"
+    },
+    {
+      "id": "app_api_delete_task",
+      "label": "api_delete_task()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_delete_task()",
+      "source_file": "app.py",
+      "source_location": "L251"
     },
     {
       "id": "app_api_duplicate_task",
@@ -1333,47 +1669,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_duplicate_task()",
       "source_file": "app.py",
       "source_location": "L257"
     },
     {
-      "id": "app_api_list_columns",
-      "label": "api_list_columns()",
+      "id": "app_api_list_payment_rows",
+      "label": "api_list_payment_rows()",
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
-      "norm_label": "api_list_columns()",
+      "norm_label": "api_list_payment_rows()",
       "source_file": "app.py",
-      "source_location": "L164"
-    },
-    {
-      "id": "app_api_list_progress_projects",
-      "label": "api_list_progress_projects()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "api_list_progress_projects()",
-      "source_file": "app.py",
-      "source_location": "L360"
-    },
-    {
-      "id": "app_api_list_tasks",
-      "label": "api_list_tasks()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "api_list_tasks()",
-      "source_file": "app.py",
-      "source_location": "L210"
+      "source_location": "L322"
     },
     {
       "id": "app_api_move_task",
@@ -1381,11 +1693,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_move_task()",
       "source_file": "app.py",
       "source_location": "L238"
+    },
+    {
+      "id": "app_api_rename_column",
+      "label": "api_rename_column()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_rename_column()",
+      "source_file": "app.py",
+      "source_location": "L187"
     },
     {
       "id": "app_api_rename_custom_field",
@@ -1393,11 +1717,47 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_rename_custom_field()",
       "source_file": "app.py",
       "source_location": "L277"
+    },
+    {
+      "id": "app_api_rename_progress_project",
+      "label": "api_rename_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_rename_progress_project()",
+      "source_file": "app.py",
+      "source_location": "L374"
+    },
+    {
+      "id": "app_api_rename_progress_week",
+      "label": "api_rename_progress_week()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_rename_progress_week()",
+      "source_file": "app.py",
+      "source_location": "L464"
+    },
+    {
+      "id": "app_api_reorder_columns",
+      "label": "api_reorder_columns()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_reorder_columns()",
+      "source_file": "app.py",
+      "source_location": "L178"
     },
     {
       "id": "app_api_set_progress_entry",
@@ -1405,11 +1765,47 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_set_progress_entry()",
       "source_file": "app.py",
       "source_location": "L518"
+    },
+    {
+      "id": "app_api_update_field_row",
+      "label": "api_update_field_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_update_field_row()",
+      "source_file": "app.py",
+      "source_location": "L307"
+    },
+    {
+      "id": "app_api_update_payment_row",
+      "label": "api_update_payment_row()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_update_payment_row()",
+      "source_file": "app.py",
+      "source_location": "L335"
+    },
+    {
+      "id": "app_api_update_progress_item",
+      "label": "api_update_progress_item()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "api_update_progress_item()",
+      "source_file": "app.py",
+      "source_location": "L495"
     },
     {
       "id": "app_api_update_task",
@@ -1417,11 +1813,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "api_update_task()",
       "source_file": "app.py",
       "source_location": "L224"
+    },
+    {
+      "id": "app_check_credentials",
+      "label": "_check_credentials()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "_check_credentials()",
+      "source_file": "app.py",
+      "source_location": "L74"
     },
     {
       "id": "app_index",
@@ -1429,7 +1837,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "index()",
       "source_file": "app.py",
@@ -1441,11 +1849,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "job_order()",
       "source_file": "app.py",
       "source_location": "L139"
+    },
+    {
+      "id": "app_login",
+      "label": "login()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "login()",
+      "source_file": "app.py",
+      "source_location": "L92"
     },
     {
       "id": "app_progress_tracker",
@@ -1453,7 +1873,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "progress_tracker()",
       "source_file": "app.py",
@@ -1465,7 +1885,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "project_management()",
       "source_file": "app.py",
@@ -1477,59 +1897,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "working_advance()",
       "source_file": "app.py",
       "source_location": "L124"
-    },
-    {
-      "id": "core_cache_get_or_set",
-      "label": "get_or_set()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "get_or_set()",
-      "source_file": "core/cache.py",
-      "source_location": "L18"
-    },
-    {
-      "id": "core_pm_db_create_progress_week",
-      "label": "create_progress_week()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "create_progress_week()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L763"
-    },
-    {
-      "id": "core_pm_db_rename_custom_field",
-      "label": "rename_custom_field()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "rename_custom_field()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L499"
-    },
-    {
-      "id": "core_pm_db_set_progress_entry",
-      "label": "set_progress_entry()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "code",
-      "norm_label": "set_progress_entry()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L896"
     },
     {
       "id": "static_job_order_addrow",
@@ -1700,40 +2072,52 @@
       "source_location": "L275"
     },
     {
-      "id": "core_pm_db_checkout",
-      "label": "_checkout()",
+      "id": "app_load_dotenv",
+      "label": "_load_dotenv()",
       "_callable": true,
       "_origin": "ast",
       "community": 18,
-      "community_name": "_PooledConnection",
+      "community_name": "_load_dotenv",
       "file_type": "code",
-      "norm_label": "_checkout()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L211"
+      "norm_label": "_load_dotenv()",
+      "source_file": "app.py",
+      "source_location": "L35"
     },
     {
-      "id": "core_pm_db_conn_init",
-      "label": ".__init__()",
+      "id": "app_api_export_progress_excel",
+      "label": "api_export_progress_excel()",
       "_callable": true,
       "_origin": "ast",
-      "community": 18,
-      "community_name": "_PooledConnection",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
       "file_type": "code",
-      "norm_label": ".__init__()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L89"
+      "norm_label": "api_export_progress_excel()",
+      "source_file": "app.py",
+      "source_location": "L415"
     },
     {
-      "id": "core_pm_db_pooledconnection_init",
-      "label": ".__init__()",
+      "id": "app_api_export_progress_pdf",
+      "label": "api_export_progress_pdf()",
       "_callable": true,
       "_origin": "ast",
-      "community": 18,
-      "community_name": "_PooledConnection",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
       "file_type": "code",
-      "norm_label": ".__init__()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L32"
+      "norm_label": "api_export_progress_pdf()",
+      "source_file": "app.py",
+      "source_location": "L432"
+    },
+    {
+      "id": "app_api_import_progress",
+      "label": "api_import_progress()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "api_import_progress()",
+      "source_file": "app.py",
+      "source_location": "L392"
     },
     {
       "id": "app_api_list_progress_items",
@@ -1741,11 +2125,71 @@
       "_callable": true,
       "_origin": "ast",
       "community": 19,
-      "community_name": "list_progress_items",
+      "community_name": "api_export_progress_excel",
       "file_type": "code",
       "norm_label": "api_list_progress_items()",
       "source_file": "app.py",
       "source_location": "L480"
+    },
+    {
+      "id": "app_api_list_progress_weeks",
+      "label": "api_list_progress_weeks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "api_list_progress_weeks()",
+      "source_file": "app.py",
+      "source_location": "L452"
+    },
+    {
+      "id": "app_generate_wad",
+      "label": "generate_wad()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "generate_wad()",
+      "source_file": "app.py",
+      "source_location": "L560"
+    },
+    {
+      "id": "app_progress_tracker_detail",
+      "label": "progress_tracker_detail()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "progress_tracker_detail()",
+      "source_file": "app.py",
+      "source_location": "L144"
+    },
+    {
+      "id": "app_safe_filename",
+      "label": "_safe_filename()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "_safe_filename()",
+      "source_file": "app.py",
+      "source_location": "L113"
+    },
+    {
+      "id": "core_pm_db_get_progress_project",
+      "label": "get_progress_project()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 19,
+      "community_name": "api_export_progress_excel",
+      "file_type": "code",
+      "norm_label": "get_progress_project()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L670"
     },
     {
       "id": "core_pm_db_list_progress_items",
@@ -1753,23 +2197,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 19,
-      "community_name": "list_progress_items",
+      "community_name": "api_export_progress_excel",
       "file_type": "code",
       "norm_label": "list_progress_items()",
       "source_file": "core/pm_db.py",
-      "source_location": "L809"
+      "source_location": "L822"
     },
     {
-      "id": "core_pm_db_natural_code_key",
-      "label": "_natural_code_key()",
+      "id": "core_pm_db_list_progress_weeks",
+      "label": "list_progress_weeks()",
       "_callable": true,
       "_origin": "ast",
       "community": 19,
-      "community_name": "list_progress_items",
+      "community_name": "api_export_progress_excel",
       "file_type": "code",
-      "norm_label": "_natural_code_key()",
+      "norm_label": "list_progress_weeks()",
       "source_file": "core/pm_db.py",
-      "source_location": "L802"
+      "source_location": "L755"
     },
     {
       "id": "static_project_addpaymentrow",
@@ -2204,244 +2648,28 @@
       "source_location": "L492"
     },
     {
-      "id": "app_api_create_custom_field",
-      "label": "api_create_custom_field()",
+      "id": "app_resource_path",
+      "label": "resource_path()",
       "_callable": true,
       "_origin": "ast",
       "community": 20,
-      "community_name": "api_create_custom_field",
+      "community_name": "resource_path",
       "file_type": "code",
-      "norm_label": "api_create_custom_field()",
+      "norm_label": "resource_path()",
       "source_file": "app.py",
-      "source_location": "L265"
+      "source_location": "L19"
     },
     {
-      "id": "core_pm_db_create_custom_field",
-      "label": "create_custom_field()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 20,
-      "community_name": "api_create_custom_field",
-      "file_type": "code",
-      "norm_label": "create_custom_field()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L484"
-    },
-    {
-      "id": "app_api_create_field_row",
-      "label": "api_create_field_row()",
+      "id": "app_require_login",
+      "label": "_require_login()",
       "_callable": true,
       "_origin": "ast",
       "community": 21,
-      "community_name": "api_create_field_row",
+      "community_name": "_require_login",
       "file_type": "code",
-      "norm_label": "api_create_field_row()",
+      "norm_label": "_require_login()",
       "source_file": "app.py",
-      "source_location": "L295"
-    },
-    {
-      "id": "core_pm_db_create_field_row",
-      "label": "create_field_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 21,
-      "community_name": "api_create_field_row",
-      "file_type": "code",
-      "norm_label": "create_field_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L514"
-    },
-    {
-      "id": "app_api_delete_column",
-      "label": "api_delete_column()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "api_delete_column",
-      "file_type": "code",
-      "norm_label": "api_delete_column()",
-      "source_file": "app.py",
-      "source_location": "L199"
-    },
-    {
-      "id": "core_pm_db_delete_column",
-      "label": "delete_column()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 22,
-      "community_name": "api_delete_column",
-      "file_type": "code",
-      "norm_label": "delete_column()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L296"
-    },
-    {
-      "id": "app_api_delete_field_row",
-      "label": "api_delete_field_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 23,
-      "community_name": "api_delete_field_row",
-      "file_type": "code",
-      "norm_label": "api_delete_field_row()",
-      "source_file": "app.py",
-      "source_location": "L316"
-    },
-    {
-      "id": "core_pm_db_delete_field_row",
-      "label": "delete_field_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 23,
-      "community_name": "api_delete_field_row",
-      "file_type": "code",
-      "norm_label": "delete_field_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L548"
-    },
-    {
-      "id": "app_api_delete_task",
-      "label": "api_delete_task()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 24,
-      "community_name": "api_delete_task",
-      "file_type": "code",
-      "norm_label": "api_delete_task()",
-      "source_file": "app.py",
-      "source_location": "L251"
-    },
-    {
-      "id": "core_pm_db_delete_task",
-      "label": "delete_task()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 24,
-      "community_name": "api_delete_task",
-      "file_type": "code",
-      "norm_label": "delete_task()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L473"
-    },
-    {
-      "id": "app_api_list_payment_rows",
-      "label": "api_list_payment_rows()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "api_list_payment_rows",
-      "file_type": "code",
-      "norm_label": "api_list_payment_rows()",
-      "source_file": "app.py",
-      "source_location": "L322"
-    },
-    {
-      "id": "core_pm_db_list_payment_rows",
-      "label": "list_payment_rows()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "api_list_payment_rows",
-      "file_type": "code",
-      "norm_label": "list_payment_rows()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L554"
-    },
-    {
-      "id": "app_api_rename_column",
-      "label": "api_rename_column()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "api_rename_column",
-      "file_type": "code",
-      "norm_label": "api_rename_column()",
-      "source_file": "app.py",
-      "source_location": "L187"
-    },
-    {
-      "id": "core_pm_db_rename_column",
-      "label": "rename_column()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "api_rename_column",
-      "file_type": "code",
-      "norm_label": "rename_column()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L288"
-    },
-    {
-      "id": "app_api_rename_progress_project",
-      "label": "api_rename_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 27,
-      "community_name": "api_rename_progress_project",
-      "file_type": "code",
-      "norm_label": "api_rename_progress_project()",
-      "source_file": "app.py",
-      "source_location": "L374"
-    },
-    {
-      "id": "core_pm_db_rename_progress_project",
-      "label": "rename_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 27,
-      "community_name": "api_rename_progress_project",
-      "file_type": "code",
-      "norm_label": "rename_progress_project()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L683"
-    },
-    {
-      "id": "app_api_rename_progress_week",
-      "label": "api_rename_progress_week()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "api_rename_progress_week",
-      "file_type": "code",
-      "norm_label": "api_rename_progress_week()",
-      "source_file": "app.py",
-      "source_location": "L464"
-    },
-    {
-      "id": "core_pm_db_rename_progress_week",
-      "label": "rename_progress_week()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "api_rename_progress_week",
-      "file_type": "code",
-      "norm_label": "rename_progress_week()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L776"
-    },
-    {
-      "id": "app_api_reorder_columns",
-      "label": "api_reorder_columns()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 29,
-      "community_name": "api_reorder_columns",
-      "file_type": "code",
-      "norm_label": "api_reorder_columns()",
-      "source_file": "app.py",
-      "source_location": "L178"
-    },
-    {
-      "id": "core_pm_db_reorder_columns",
-      "label": "reorder_columns()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 29,
-      "community_name": "api_reorder_columns",
-      "file_type": "code",
-      "norm_label": "reorder_columns()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L312"
+      "source_location": "L79"
     },
     {
       "id": "core_docx_filler_wad_fill_extra_swa_rows",
@@ -2612,208 +2840,16 @@
       "source_location": "L91"
     },
     {
-      "id": "app_api_update_field_row",
-      "label": "api_update_field_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "api_update_field_row",
-      "file_type": "code",
-      "norm_label": "api_update_field_row()",
-      "source_file": "app.py",
-      "source_location": "L307"
-    },
-    {
-      "id": "core_pm_db_update_field_row",
-      "label": "update_field_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 30,
-      "community_name": "api_update_field_row",
-      "file_type": "code",
-      "norm_label": "update_field_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L529"
-    },
-    {
-      "id": "app_api_update_payment_row",
-      "label": "api_update_payment_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 31,
-      "community_name": "api_update_payment_row",
-      "file_type": "code",
-      "norm_label": "api_update_payment_row()",
-      "source_file": "app.py",
-      "source_location": "L335"
-    },
-    {
-      "id": "core_pm_db_update_payment_row",
-      "label": "update_payment_row()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 31,
-      "community_name": "api_update_payment_row",
-      "file_type": "code",
-      "norm_label": "update_payment_row()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L602"
-    },
-    {
-      "id": "app_api_export_progress_excel",
-      "label": "api_export_progress_excel()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "api_export_progress_excel()",
-      "source_file": "app.py",
-      "source_location": "L415"
-    },
-    {
-      "id": "app_api_export_progress_pdf",
-      "label": "api_export_progress_pdf()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "api_export_progress_pdf()",
-      "source_file": "app.py",
-      "source_location": "L432"
-    },
-    {
-      "id": "app_api_list_progress_weeks",
-      "label": "api_list_progress_weeks()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "api_list_progress_weeks()",
-      "source_file": "app.py",
-      "source_location": "L452"
-    },
-    {
-      "id": "app_app_dir",
-      "label": "app_dir()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "app_dir()",
-      "source_file": "app.py",
-      "source_location": "L27"
-    },
-    {
-      "id": "app_check_credentials",
-      "label": "_check_credentials()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "_check_credentials()",
-      "source_file": "app.py",
-      "source_location": "L74"
-    },
-    {
       "id": "app_generate",
       "label": "generate()",
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "code",
       "norm_label": "generate()",
       "source_file": "app.py",
       "source_location": "L533"
-    },
-    {
-      "id": "app_generate_wad",
-      "label": "generate_wad()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "generate_wad()",
-      "source_file": "app.py",
-      "source_location": "L560"
-    },
-    {
-      "id": "app_load_dotenv",
-      "label": "_load_dotenv()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "_load_dotenv()",
-      "source_file": "app.py",
-      "source_location": "L35"
-    },
-    {
-      "id": "app_login",
-      "label": "login()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "login()",
-      "source_file": "app.py",
-      "source_location": "L92"
-    },
-    {
-      "id": "app_progress_tracker_detail",
-      "label": "progress_tracker_detail()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "progress_tracker_detail()",
-      "source_file": "app.py",
-      "source_location": "L144"
-    },
-    {
-      "id": "app_require_login",
-      "label": "_require_login()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "_require_login()",
-      "source_file": "app.py",
-      "source_location": "L79"
-    },
-    {
-      "id": "app_resource_path",
-      "label": "resource_path()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "resource_path()",
-      "source_file": "app.py",
-      "source_location": "L19"
-    },
-    {
-      "id": "app_safe_filename",
-      "label": "_safe_filename()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "_safe_filename()",
-      "source_file": "app.py",
-      "source_location": "L113"
     },
     {
       "id": "core_docx_filler_fill_template",
@@ -2821,7 +2857,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "code",
       "norm_label": "fill_template()",
       "source_file": "core/docx_filler.py",
@@ -2833,7 +2869,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "code",
       "norm_label": "prepare_replacements()",
       "source_file": "core/docx_filler.py",
@@ -2845,35 +2881,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "code",
       "norm_label": "format_date()",
       "source_file": "core/docx_utils.py",
       "source_location": "L17"
-    },
-    {
-      "id": "core_pm_db_get_progress_project",
-      "label": "get_progress_project()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "get_progress_project()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L670"
-    },
-    {
-      "id": "core_pm_db_list_progress_weeks",
-      "label": "list_progress_weeks()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "list_progress_weeks()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L755"
     },
     {
       "id": "core_progress_export_build_category_card",
@@ -3404,6 +3416,18 @@
       "source_location": "L1"
     },
     {
+      "id": "core_pm_db_conn_execute",
+      "label": ".execute()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "_Cursor",
+      "file_type": "code",
+      "norm_label": ".execute()",
+      "source_file": "core/pm_db.py",
+      "source_location": "L92"
+    },
+    {
       "id": "core_pm_db_cursor_execute",
       "label": ".execute()",
       "_callable": true,
@@ -3620,24 +3644,12 @@
       "source_location": "L62"
     },
     {
-      "id": "app_api_import_progress",
-      "label": "api_import_progress()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "api_import_progress",
-      "file_type": "code",
-      "norm_label": "api_import_progress()",
-      "source_file": "app.py",
-      "source_location": "L392"
-    },
-    {
       "id": "core_boq_import_parse",
       "label": "parse()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "code",
       "norm_label": "parse()",
       "source_file": "core/boq_import.py",
@@ -3649,7 +3661,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "code",
       "norm_label": "field()",
       "source_file": "core/boq_import.py",
@@ -3661,23 +3673,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "code",
       "norm_label": "_to_float()",
       "source_file": "core/boq_import.py",
       "source_location": "L35"
-    },
-    {
-      "id": "core_pm_db_replace_progress_data",
-      "label": "replace_progress_data()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "api_import_progress",
-      "file_type": "code",
-      "norm_label": "replace_progress_data()",
-      "source_file": "core/pm_db.py",
-      "source_location": "L707"
     },
     {
       "id": "static_progress_tracker",
@@ -3702,6 +3702,17 @@
       "source_location": "L1"
     },
     {
+      "id": "pgconnection",
+      "label": "PgConnection",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "code",
+      "norm_label": "pgconnection",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "core_pm_db_rationale_1",
       "label": "Postgres-backed storage (via a Neon database) for the Project Management board\u2026",
       "_origin": "ast",
@@ -3713,6 +3724,28 @@
       "source_location": "L1"
     },
     {
+      "id": "core_pm_db_rationale_100",
+      "label": "Opens the connection pool and creates the tables (if needed). Must be called\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "opens the connection pool and creates the tables (if needed). must be called...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L100"
+    },
+    {
+      "id": "core_pm_db_rationale_212",
+      "label": "Takes a connection from the pool, swapping out any that died while idle. Fresh\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "takes a connection from the pool, swapping out any that died while idle. fresh...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L212"
+    },
+    {
       "id": "core_pm_db_rationale_259",
       "label": "Sets each task's \"custom_fields\" (each field with its \"rows\") in two queries\u2026",
       "_origin": "ast",
@@ -3722,6 +3755,17 @@
       "norm_label": "sets each task's \"custom_fields\" (each field with its \"rows\") in two queries...",
       "source_file": "core/pm_db.py",
       "source_location": "L259"
+    },
+    {
+      "id": "core_pm_db_rationale_29",
+      "label": "psycopg2 connection that remembers when it was last used, so _checkout() only\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "psycopg2 connection that remembers when it was last used, so _checkout() only...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L29"
     },
     {
       "id": "core_pm_db_rationale_371",
@@ -3744,6 +3788,61 @@
       "norm_label": "moves a task to `status` column at `index` (0-based), used for drag-and-drop...",
       "source_file": "core/pm_db.py",
       "source_location": "L397"
+    },
+    {
+      "id": "core_pm_db_rationale_632",
+      "label": "Alphabetical by name \u2014 each project is a fully separate tracker (its own\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "alphabetical by name \u2014 each project is a fully separate tracker (its own...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L632"
+    },
+    {
+      "id": "core_pm_db_rationale_708",
+      "label": "Wipes a project's tracker (categories, subcategories, items, weeks, and\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "wipes a project's tracker (categories, subcategories, items, weeks, and...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L708"
+    },
+    {
+      "id": "core_pm_db_rationale_764",
+      "label": "Starts the new week as a copy of the previous week's entries \u2014 they're\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "starts the new week as a copy of the previous week's entries \u2014 they're...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L764"
+    },
+    {
+      "id": "core_pm_db_rationale_816",
+      "label": "Splits a code like 'A1.10' into ('a', 1, '.', 10, '') so numeric runs sort by\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "splits a code like 'a1.10' into ('a', 1, '.', 10, '') so numeric runs sort by...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L816"
+    },
+    {
+      "id": "core_pm_db_rationale_847",
+      "label": "level: 0 = category, 1 = subcategory (tied to the category above it), 2 = leaf\u2026",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "pm_db.py",
+      "file_type": "rationale",
+      "norm_label": "level: 0 = category, 1 = subcategory (tied to the category above it), 2 = leaf...",
+      "source_file": "core/pm_db.py",
+      "source_location": "L847"
     },
     {
       "id": "core_pm_db_rationale_86",
@@ -3901,7 +4000,7 @@
       "label": "after_request",
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "code",
       "norm_label": "after_request",
       "source_file": "",
@@ -3912,7 +4011,7 @@
       "label": "cache.py",
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "code",
       "norm_label": "cache.py",
       "source_file": "core/cache.py",
@@ -3923,7 +4022,7 @@
       "label": "Any write under /api/ can change what the cached list endpoints below would\u2026",
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "rationale",
       "norm_label": "any write under /api/ can change what the cached list endpoints below would...",
       "source_file": "app.py",
@@ -3934,18 +4033,29 @@
       "label": "Redis-backed cache for read-heavy board/tracker queries (columns, tasks,\u2026",
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "rationale",
       "norm_label": "redis-backed cache for read-heavy board/tracker queries (columns, tasks,...",
       "source_file": "core/cache.py",
       "source_location": "L1"
     },
     {
+      "id": "core_cache_rationale_19",
+      "label": "Returns the cached value for `key`; on a miss (including TTL expiry) calls\u2026",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "get_or_set",
+      "file_type": "rationale",
+      "norm_label": "returns the cached value for `key`; on a miss (including ttl expiry) calls...",
+      "source_file": "core/cache.py",
+      "source_location": "L19"
+    },
+    {
       "id": "core_cache_rationale_37",
       "label": "Flushes every cached key. Called after any write.",
       "_origin": "ast",
       "community": 13,
-      "community_name": "_invalidate_cache_on_write",
+      "community_name": "get_or_set",
       "file_type": "rationale",
       "norm_label": "flushes every cached key. called after any write.",
       "source_file": "core/cache.py",
@@ -3963,59 +4073,48 @@
       "source_location": "L1"
     },
     {
-      "id": "core_pm_db_rationale_100",
-      "label": "Opens the connection pool and creates the tables (if needed). Must be called\u2026",
+      "id": "app_rationale_28",
+      "label": "Writable directory next to the running script/executable, used for generated\u2026",
       "_origin": "ast",
       "community": 15,
-      "community_name": "_connect",
+      "community_name": "app_dir",
       "file_type": "rationale",
-      "norm_label": "opens the connection pool and creates the tables (if needed). must be called...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L100"
+      "norm_label": "writable directory next to the running script/executable, used for generated...",
+      "source_file": "app.py",
+      "source_location": "L28"
     },
     {
-      "id": "core_pm_db_rationale_632",
-      "label": "Alphabetical by name \u2014 each project is a fully separate tracker (its own\u2026",
+      "id": "app",
+      "label": "app.py",
       "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "rationale",
-      "norm_label": "alphabetical by name \u2014 each project is a fully separate tracker (its own...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L632"
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "app.py",
+      "source_file": "app.py",
+      "source_location": "L1"
     },
     {
-      "id": "core_pm_db_rationale_834",
-      "label": "level: 0 = category, 1 = subcategory (tied to the category above it), 2 = leaf\u2026",
+      "id": "core_init",
+      "label": "__init__.py",
       "_origin": "ast",
-      "community": 15,
-      "community_name": "_connect",
-      "file_type": "rationale",
-      "norm_label": "level: 0 = category, 1 = subcategory (tied to the category above it), 2 = leaf...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L834"
+      "community": 16,
+      "community_name": "app.py",
+      "file_type": "code",
+      "norm_label": "__init__.py",
+      "source_file": "core/__init__.py",
+      "source_location": "L1"
     },
     {
       "id": "route",
       "label": "route",
       "_origin": "ast",
       "community": 16,
-      "community_name": "route",
+      "community_name": "app.py",
       "file_type": "code",
       "norm_label": "route",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "core_cache_rationale_19",
-      "label": "Returns the cached value for `key`; on a miss (including TTL expiry) calls\u2026",
-      "_origin": "ast",
-      "community": 16,
-      "community_name": "route",
-      "file_type": "rationale",
-      "norm_label": "returns the cached value for `key`; on a miss (including ttl expiry) calls...",
-      "source_file": "core/cache.py",
-      "source_location": "L19"
     },
     {
       "id": "static_job_order",
@@ -4029,59 +4128,26 @@
       "source_location": "L1"
     },
     {
-      "id": "pgconnection",
-      "label": "PgConnection",
+      "id": "app_rationale_36",
+      "label": "Minimal .env loader for local dev (`python app.py`); in Docker these vars\u2026",
       "_origin": "ast",
       "community": 18,
-      "community_name": "_PooledConnection",
-      "file_type": "code",
-      "norm_label": "pgconnection",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "core_pm_db_rationale_212",
-      "label": "Takes a connection from the pool, swapping out any that died while idle. Fresh\u2026",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "_PooledConnection",
+      "community_name": "_load_dotenv",
       "file_type": "rationale",
-      "norm_label": "takes a connection from the pool, swapping out any that died while idle. fresh...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L212"
+      "norm_label": "minimal .env loader for local dev (`python app.py`); in docker these vars...",
+      "source_file": "app.py",
+      "source_location": "L36"
     },
     {
-      "id": "core_pm_db_rationale_29",
-      "label": "psycopg2 connection that remembers when it was last used, so _checkout() only\u2026",
-      "_origin": "ast",
-      "community": 18,
-      "community_name": "_PooledConnection",
-      "file_type": "rationale",
-      "norm_label": "psycopg2 connection that remembers when it was last used, so _checkout() only...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L29"
-    },
-    {
-      "id": "core_pm_db_rationale_803",
-      "label": "Splits a code like 'A1.10' into ('a', 1, '.', 10, '') so numeric runs sort by\u2026",
-      "_origin": "ast",
-      "community": 19,
-      "community_name": "list_progress_items",
-      "file_type": "rationale",
-      "norm_label": "splits a code like 'a1.10' into ('a', 1, '.', 10, '') so numeric runs sort by...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L803"
-    },
-    {
-      "id": "core_pm_db_rationale_810",
+      "id": "core_pm_db_rationale_823",
       "label": "Alphabetical by Item code (e.g. A, A1, A2, B, BS1, BS2 \u2014 a category's code is\u2026",
       "_origin": "ast",
       "community": 19,
-      "community_name": "list_progress_items",
+      "community_name": "api_export_progress_excel",
       "file_type": "rationale",
       "norm_label": "alphabetical by item code (e.g. a, a1, a2, b, bs1, bs2 \u2014 a category's code is...",
       "source_file": "core/pm_db.py",
-      "source_location": "L810"
+      "source_location": "L823"
     },
     {
       "id": "static_project",
@@ -4093,6 +4159,28 @@
       "norm_label": "project.js",
       "source_file": "static/project.js",
       "source_location": "L1"
+    },
+    {
+      "id": "app_rationale_20",
+      "label": "Path to a bundled resource (template.docx, templates/, static/). Works both\u2026",
+      "_origin": "ast",
+      "community": 20,
+      "community_name": "resource_path",
+      "file_type": "rationale",
+      "norm_label": "path to a bundled resource (template.docx, templates/, static/). works both...",
+      "source_file": "app.py",
+      "source_location": "L20"
+    },
+    {
+      "id": "before_request",
+      "label": "before_request",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "_require_login",
+      "file_type": "code",
+      "norm_label": "before_request",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "core_docx_filler_wad",
@@ -4227,88 +4315,22 @@
       "source_location": "L46"
     },
     {
-      "id": "app",
-      "label": "app.py",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "app.py",
-      "source_file": "app.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "before_request",
-      "label": "before_request",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "before_request",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "core_docx_filler",
       "label": "docx_filler.py",
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "code",
       "norm_label": "docx_filler.py",
       "source_file": "core/docx_filler.py",
       "source_location": "L1"
     },
     {
-      "id": "core_init",
-      "label": "__init__.py",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "code",
-      "norm_label": "__init__.py",
-      "source_file": "core/__init__.py",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_rationale_20",
-      "label": "Path to a bundled resource (template.docx, templates/, static/). Works both\u2026",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "rationale",
-      "norm_label": "path to a bundled resource (template.docx, templates/, static/). works both...",
-      "source_file": "app.py",
-      "source_location": "L20"
-    },
-    {
-      "id": "app_rationale_28",
-      "label": "Writable directory next to the running script/executable, used for generated\u2026",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "rationale",
-      "norm_label": "writable directory next to the running script/executable, used for generated...",
-      "source_file": "app.py",
-      "source_location": "L28"
-    },
-    {
-      "id": "app_rationale_36",
-      "label": "Minimal .env loader for local dev (`python app.py`); in Docker these vars\u2026",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "app.py",
-      "file_type": "rationale",
-      "norm_label": "minimal .env loader for local dev (`python app.py`); in docker these vars...",
-      "source_file": "app.py",
-      "source_location": "L36"
-    },
-    {
       "id": "core_docx_filler_rationale_1",
       "label": "Fills bracketed placeholders (e.g. ``[Contractor Name]``) in the Contract for\u2026",
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "rationale",
       "norm_label": "fills bracketed placeholders (e.g. ``[contractor name]``) in the contract for...",
       "source_file": "core/docx_filler.py",
@@ -4319,7 +4341,7 @@
       "label": "Normalizes raw request data into the final placeholder -> text map used for\u2026",
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "rationale",
       "norm_label": "normalizes raw request data into the final placeholder -> text map used for...",
       "source_file": "core/docx_filler.py",
@@ -4330,7 +4352,7 @@
       "label": "Fills the Contract for Works template with the given data and writes the result\u2026",
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "rationale",
       "norm_label": "fills the contract for works template with the given data and writes the result...",
       "source_file": "core/docx_filler.py",
@@ -4341,7 +4363,7 @@
       "label": "Accepts an ISO date (YYYY-MM-DD) or a plain string and returns a human readable\u2026",
       "_origin": "ast",
       "community": 4,
-      "community_name": "app.py",
+      "community_name": "docx_filler.py",
       "file_type": "rationale",
       "norm_label": "accepts an iso date (yyyy-mm-dd) or a plain string and returns a human readable...",
       "source_file": "core/docx_utils.py",
@@ -4517,7 +4539,7 @@
       "label": "boq_import.py",
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "code",
       "norm_label": "boq_import.py",
       "source_file": "core/boq_import.py",
@@ -4528,7 +4550,7 @@
       "label": "Parses a tab-separated BOQ progress-tracker export (Item / Item Description /\u2026",
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "rationale",
       "norm_label": "parses a tab-separated boq progress-tracker export (item / item description /...",
       "source_file": "core/boq_import.py",
@@ -4539,22 +4561,11 @@
       "label": "Returns (week_labels, rows). Raises ValueError if the file doesn't look like a\u2026",
       "_origin": "ast",
       "community": 9,
-      "community_name": "api_import_progress",
+      "community_name": "parse",
       "file_type": "rationale",
       "norm_label": "returns (week_labels, rows). raises valueerror if the file doesn't look like a...",
       "source_file": "core/boq_import.py",
       "source_location": "L46"
-    },
-    {
-      "id": "core_pm_db_rationale_708",
-      "label": "Wipes a project's tracker (categories, subcategories, items, weeks, and\u2026",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "api_import_progress",
-      "file_type": "rationale",
-      "norm_label": "wipes a project's tracker (categories, subcategories, items, weeks, and...",
-      "source_file": "core/pm_db.py",
-      "source_location": "L708"
     }
   ],
   "links": [
@@ -5587,7 +5598,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L836",
+      "source_location": "L849",
       "weight": 1.0
     },
     {
@@ -5611,7 +5622,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L764",
+      "source_location": "L766",
       "weight": 1.0
     },
     {
@@ -5755,7 +5766,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L890",
+      "source_location": "L903",
       "weight": 1.0
     },
     {
@@ -5779,7 +5790,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L785",
+      "source_location": "L798",
       "weight": 1.0
     },
     {
@@ -5887,7 +5898,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L814",
+      "source_location": "L827",
       "weight": 1.0
     },
     {
@@ -5899,7 +5910,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L829",
+      "source_location": "L842",
       "weight": 1.0
     },
     {
@@ -6007,7 +6018,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L777",
+      "source_location": "L790",
       "weight": 1.0
     },
     {
@@ -6091,7 +6102,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L897",
+      "source_location": "L910",
       "weight": 1.0
     },
     {
@@ -6127,7 +6138,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L868",
+      "source_location": "L881",
       "weight": 1.0
     },
     {
@@ -6139,7 +6150,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/pm_db.py",
-      "source_location": "L886",
+      "source_location": "L899",
       "weight": 1.0
     },
     {
@@ -7591,7 +7602,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L882",
+      "source_location": "L895",
       "weight": 1.0
     },
     {
@@ -7603,7 +7614,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L890",
+      "source_location": "L903",
       "weight": 1.0
     },
     {
@@ -7615,12 +7626,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L891",
+      "source_location": "L904",
       "weight": 1.0
     },
     {
       "source": "static_progress_tracker_addweek",
-      "target": "static_progress_tracker_api",
+      "target": "static_progress_tracker_latestweek",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7632,6 +7643,18 @@
     },
     {
       "source": "static_progress_tracker_addweek",
+      "target": "static_progress_tracker_api",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "static/progress_tracker.js",
+      "source_location": "L565",
+      "weight": 1.0
+    },
+    {
+      "source": "static_progress_tracker_addweek",
       "target": "static_progress_tracker_renderhead",
       "relation": "calls",
       "_origin": "ast",
@@ -7639,7 +7662,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L569",
+      "source_location": "L577",
       "weight": 1.0
     },
     {
@@ -7651,7 +7674,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L570",
+      "source_location": "L578",
       "weight": 1.0
     },
     {
@@ -7663,7 +7686,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L571",
+      "source_location": "L579",
       "weight": 1.0
     },
     {
@@ -7675,7 +7698,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L572",
+      "source_location": "L580",
       "weight": 1.0
     },
     {
@@ -7687,7 +7710,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L573",
+      "source_location": "L581",
       "weight": 1.0
     },
     {
@@ -7831,7 +7854,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L844",
+      "source_location": "L857",
       "weight": 1.0
     },
     {
@@ -7843,7 +7866,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1047",
+      "source_location": "L1060",
       "weight": 1.0
     },
     {
@@ -7855,7 +7878,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1055",
+      "source_location": "L1068",
       "weight": 1.0
     },
     {
@@ -7867,7 +7890,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1056",
+      "source_location": "L1069",
       "weight": 1.0
     },
     {
@@ -7879,7 +7902,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1057",
+      "source_location": "L1070",
       "weight": 1.0
     },
     {
@@ -7891,7 +7914,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L927",
+      "source_location": "L940",
       "weight": 1.0
     },
     {
@@ -8071,7 +8094,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L850",
+      "source_location": "L863",
       "weight": 1.0
     },
     {
@@ -8227,7 +8250,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L583",
+      "source_location": "L591",
       "weight": 1.0
     },
     {
@@ -8239,7 +8262,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L599",
+      "source_location": "L607",
       "weight": 1.0
     },
     {
@@ -8251,7 +8274,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L611",
+      "source_location": "L619",
       "weight": 1.0
     },
     {
@@ -8263,7 +8286,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L611",
+      "source_location": "L619",
       "weight": 1.0
     },
     {
@@ -8275,7 +8298,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L622",
+      "source_location": "L630",
       "weight": 1.0
     },
     {
@@ -8311,7 +8334,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L630",
+      "source_location": "L638",
       "weight": 1.0
     },
     {
@@ -8323,7 +8346,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L877",
+      "source_location": "L890",
       "weight": 1.0
     },
     {
@@ -8335,7 +8358,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L649",
+      "source_location": "L660",
       "weight": 1.0
     },
     {
@@ -8347,7 +8370,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L649",
+      "source_location": "L660",
       "weight": 1.0
     },
     {
@@ -8359,7 +8382,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L650",
+      "source_location": "L661",
       "weight": 1.0
     },
     {
@@ -8371,7 +8394,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L651",
+      "source_location": "L662",
       "weight": 1.0
     },
     {
@@ -8383,7 +8406,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L768",
+      "source_location": "L779",
       "weight": 1.0
     },
     {
@@ -8395,7 +8418,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L774",
+      "source_location": "L785",
       "weight": 1.0
     },
     {
@@ -8407,7 +8430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L775",
+      "source_location": "L786",
       "weight": 1.0
     },
     {
@@ -8419,7 +8442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L784",
+      "source_location": "L795",
       "weight": 1.0
     },
     {
@@ -8431,7 +8454,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L788",
+      "source_location": "L799",
       "weight": 1.0
     },
     {
@@ -8443,7 +8466,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L695",
+      "source_location": "L706",
       "weight": 1.0
     },
     {
@@ -8455,7 +8478,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L696",
+      "source_location": "L707",
       "weight": 1.0
     },
     {
@@ -8467,7 +8490,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L699",
+      "source_location": "L710",
       "weight": 1.0
     },
     {
@@ -8479,7 +8502,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L708",
+      "source_location": "L719",
       "weight": 1.0
     },
     {
@@ -8491,7 +8514,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L708",
+      "source_location": "L719",
       "weight": 1.0
     },
     {
@@ -8503,7 +8526,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L725",
+      "source_location": "L736",
       "weight": 1.0
     },
     {
@@ -8515,7 +8538,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L730",
+      "source_location": "L741",
       "weight": 1.0
     },
     {
@@ -8527,7 +8550,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1008",
+      "source_location": "L1021",
       "weight": 1.0
     },
     {
@@ -8623,7 +8646,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L910",
+      "source_location": "L923",
       "weight": 1.0
     },
     {
@@ -9451,7 +9474,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L687",
+      "source_location": "L698",
       "weight": 1.0
     },
     {
@@ -10279,7 +10302,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "core/pm_db.py",
-      "source_location": "L791",
+      "source_location": "L804",
       "weight": 1.0
     },
     {
@@ -11619,7 +11642,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L776",
+      "source_location": "L789",
       "weight": 1.0
     },
     {
@@ -11630,7 +11653,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L784",
+      "source_location": "L797",
       "weight": 1.0
     },
     {
@@ -11641,7 +11664,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L791",
+      "source_location": "L804",
       "weight": 1.0
     },
     {
@@ -11652,7 +11675,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L802",
+      "source_location": "L815",
       "weight": 1.0
     },
     {
@@ -11663,7 +11686,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L809",
+      "source_location": "L822",
       "weight": 1.0
     },
     {
@@ -11674,7 +11697,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L833",
+      "source_location": "L846",
       "weight": 1.0
     },
     {
@@ -11696,7 +11719,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L867",
+      "source_location": "L880",
       "weight": 1.0
     },
     {
@@ -11707,7 +11730,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L889",
+      "source_location": "L902",
       "weight": 1.0
     },
     {
@@ -11718,7 +11741,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L896",
+      "source_location": "L909",
       "weight": 1.0
     },
     {
@@ -12515,6 +12538,17 @@
     },
     {
       "source": "static_progress_tracker",
+      "target": "static_progress_tracker_starteditprojecttitle",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "static/progress_tracker.js",
+      "source_location": "L1005",
+      "weight": 1.0
+    },
+    {
+      "source": "static_progress_tracker",
       "target": "static_progress_tracker_wraptd",
       "relation": "contains",
       "_origin": "ast",
@@ -12532,7 +12566,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L1044",
+      "source_location": "L1057",
       "weight": 1.0
     },
     {
@@ -12851,7 +12885,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L581",
+      "source_location": "L589",
       "weight": 1.0
     },
     {
@@ -12862,7 +12896,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L629",
+      "source_location": "L637",
       "weight": 1.0
     },
     {
@@ -12873,7 +12907,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L638",
+      "source_location": "L648",
       "weight": 1.0
     },
     {
@@ -12917,7 +12951,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L841",
+      "source_location": "L854",
       "weight": 1.0
     },
     {
@@ -12928,7 +12962,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L848",
+      "source_location": "L861",
       "weight": 1.0
     },
     {
@@ -12939,7 +12973,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L858",
+      "source_location": "L871",
       "weight": 1.0
     },
     {
@@ -12950,18 +12984,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L876",
-      "weight": 1.0
-    },
-    {
-      "source": "static_progress_tracker",
-      "target": "static_progress_tracker_additem",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "static/progress_tracker.js",
-      "source_location": "L880",
+      "source_location": "L889",
       "weight": 1.0
     },
     {
@@ -12977,13 +13000,24 @@
     },
     {
       "source": "static_progress_tracker",
+      "target": "static_progress_tracker_additem",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "static/progress_tracker.js",
+      "source_location": "L893",
+      "weight": 1.0
+    },
+    {
+      "source": "static_progress_tracker",
       "target": "static_progress_tracker_pdfweekboxes",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L905",
+      "source_location": "L918",
       "weight": 1.0
     },
     {
@@ -12994,18 +13028,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L909",
-      "weight": 1.0
-    },
-    {
-      "source": "static_progress_tracker",
-      "target": "static_progress_tracker_openpdfmodal",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "static/progress_tracker.js",
-      "source_location": "L917",
+      "source_location": "L922",
       "weight": 1.0
     },
     {
@@ -13021,24 +13044,24 @@
     },
     {
       "source": "static_progress_tracker",
+      "target": "static_progress_tracker_openpdfmodal",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "static/progress_tracker.js",
+      "source_location": "L930",
+      "weight": 1.0
+    },
+    {
+      "source": "static_progress_tracker",
       "target": "static_progress_tracker_closepdfmodal",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "static/progress_tracker.js",
-      "source_location": "L935",
-      "weight": 1.0
-    },
-    {
-      "source": "static_progress_tracker",
-      "target": "static_progress_tracker_starteditprojecttitle",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "static/progress_tracker.js",
-      "source_location": "L992",
+      "source_location": "L948",
       "weight": 1.0
     },
     {
@@ -14131,36 +14154,47 @@
       "weight": 1.0
     },
     {
-      "source": "core_pm_db_rationale_803",
+      "source": "core_pm_db_rationale_764",
+      "target": "core_pm_db_create_progress_week",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "core/pm_db.py",
+      "source_location": "L764",
+      "weight": 1.0
+    },
+    {
+      "source": "core_pm_db_rationale_816",
       "target": "core_pm_db_natural_code_key",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L803",
+      "source_location": "L816",
       "weight": 1.0
     },
     {
-      "source": "core_pm_db_rationale_810",
+      "source": "core_pm_db_rationale_823",
       "target": "core_pm_db_list_progress_items",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L810",
+      "source_location": "L823",
       "weight": 1.0
     },
     {
-      "source": "core_pm_db_rationale_834",
+      "source": "core_pm_db_rationale_847",
       "target": "core_pm_db_create_progress_item",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/pm_db.py",
-      "source_location": "L834",
+      "source_location": "L847",
       "weight": 1.0
     },
     {
@@ -14312,7 +14346,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L926",
+      "source_location": "L939",
       "weight": 1.0
     },
     {
@@ -14324,7 +14358,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L821",
+      "source_location": "L832",
       "weight": 1.0
     },
     {
@@ -14336,7 +14370,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "static/progress_tracker.js",
-      "source_location": "L736",
+      "source_location": "L747",
       "weight": 1.0
     },
     {
@@ -14437,5 +14471,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "776d38cef5e6655af2dcbd10843e6f83508fc96c"
+  "built_at_commit": "02f62253eb30bcdb5db3bd6a1614a46607fdc2d0"
 }

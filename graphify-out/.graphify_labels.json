@@ -3,7 +3,6 @@
   "1": "pm_db.py",
   "2": "project.js",
   "3": "docx_filler_wad.py",
-  "4": "docx_filler.py",
   "5": "progress_export.py",
   "6": "html-to-image.js",
   "7": "_Cursor",
@@ -12,13 +11,7 @@
   "10": "ICRC Contract Generator",
   "11": "number-to-words.js",
   "12": "progress_tracker_projects.js",
-  "13": "get_or_set",
   "14": "script.js",
-  "15": "app_dir",
   "16": "app.py",
-  "17": "job_order.js",
-  "18": "_load_dotenv",
-  "19": "api_export_progress_excel",
-  "20": "resource_path",
-  "21": "_require_login"
+  "17": "job_order.js"
 }

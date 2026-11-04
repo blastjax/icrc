@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "static/progress_tracker.js": {
-    "mtime": 1793757351.5875535,
-    "seen": 1793757362.9731402,
-    "ast_hash": "f1a7ce02f1104a7e2059416996b3070f",
+    "mtime": 1793757888.8236241,
+    "seen": 1793757905.0251467,
+    "ast_hash": "239b54d58fb798ef267f8f30ee74457c",
     "semantic_hash": ""
   },
   "static/progress_tracker_projects.js": {
@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "templates/progress_tracker_detail.html": {
-    "mtime": 1791268912.2148793,
-    "seen": 1791268996.785407,
-    "ast_hash": "22bf4a45171f8cc12f0daf4a6a77640a",
+    "mtime": 1793757896.9307716,
+    "seen": 1793757905.0251594,
+    "ast_hash": "466688b6cccb63ac15e2b460b42f1158",
     "semantic_hash": ""
   },
   "templates/project_management.html": {
