@@ -10,7 +10,7 @@ templates, plus a project management board and a BOQ progress tracker.
   preserving their original formatting.
 - **Project management board** — a Kanban-style task board with custom
   fields and payment tracking, backed by a local SQLite database.
-- **Progress tracker** — import a tab-separated BOQ export, track weekly
+- **Progress tracker** — import a Consolidated BOQ (.xlsx), track weekly
   completion per item, and export the result to Excel or PDF.
 
 ## Project layout

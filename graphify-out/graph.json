@@ -1481,7 +1481,7 @@
       "file_type": "code",
       "norm_label": "api_create_progress_item()",
       "source_file": "app.py",
-      "source_location": "L485"
+      "source_location": "L482"
     },
     {
       "id": "app_api_create_progress_project",
@@ -1505,7 +1505,7 @@
       "file_type": "code",
       "norm_label": "api_create_progress_week()",
       "source_file": "app.py",
-      "source_location": "L457"
+      "source_location": "L454"
     },
     {
       "id": "app_api_create_task",
@@ -1577,7 +1577,7 @@
       "file_type": "code",
       "norm_label": "api_delete_progress_item()",
       "source_file": "app.py",
-      "source_location": "L512"
+      "source_location": "L509"
     },
     {
       "id": "app_api_delete_progress_project",
@@ -1601,7 +1601,7 @@
       "file_type": "code",
       "norm_label": "api_delete_progress_week()",
       "source_file": "app.py",
-      "source_location": "L474"
+      "source_location": "L471"
     },
     {
       "id": "app_api_delete_task",
@@ -1637,7 +1637,7 @@
       "file_type": "code",
       "norm_label": "api_export_progress_excel()",
       "source_file": "app.py",
-      "source_location": "L415"
+      "source_location": "L412"
     },
     {
       "id": "app_api_export_progress_pdf",
@@ -1649,7 +1649,7 @@
       "file_type": "code",
       "norm_label": "api_export_progress_pdf()",
       "source_file": "app.py",
-      "source_location": "L432"
+      "source_location": "L429"
     },
     {
       "id": "app_api_import_progress",
@@ -1697,7 +1697,7 @@
       "file_type": "code",
       "norm_label": "api_list_progress_items()",
       "source_file": "app.py",
-      "source_location": "L480"
+      "source_location": "L477"
     },
     {
       "id": "app_api_list_progress_projects",
@@ -1721,7 +1721,7 @@
       "file_type": "code",
       "norm_label": "api_list_progress_weeks()",
       "source_file": "app.py",
-      "source_location": "L452"
+      "source_location": "L449"
     },
     {
       "id": "app_api_list_tasks",
@@ -1793,7 +1793,7 @@
       "file_type": "code",
       "norm_label": "api_rename_progress_week()",
       "source_file": "app.py",
-      "source_location": "L464"
+      "source_location": "L461"
     },
     {
       "id": "app_api_reorder_columns",
@@ -1817,7 +1817,7 @@
       "file_type": "code",
       "norm_label": "api_set_progress_entry()",
       "source_file": "app.py",
-      "source_location": "L518"
+      "source_location": "L515"
     },
     {
       "id": "app_api_update_field_row",
@@ -1853,7 +1853,7 @@
       "file_type": "code",
       "norm_label": "api_update_progress_item()",
       "source_file": "app.py",
-      "source_location": "L495"
+      "source_location": "L492"
     },
     {
       "id": "app_api_update_task",
@@ -1901,7 +1901,7 @@
       "file_type": "code",
       "norm_label": "generate()",
       "source_file": "app.py",
-      "source_location": "L533"
+      "source_location": "L530"
     },
     {
       "id": "app_generate_wad",
@@ -1913,7 +1913,7 @@
       "file_type": "code",
       "norm_label": "generate_wad()",
       "source_file": "app.py",
-      "source_location": "L560"
+      "source_location": "L557"
     },
     {
       "id": "app_index",
@@ -3673,23 +3673,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "code",
       "norm_label": "parse()",
       "source_file": "core/boq_import.py",
-      "source_location": "L45"
+      "source_location": "L49"
     },
     {
-      "id": "core_boq_import_parse_field",
-      "label": "field()",
+      "id": "core_boq_import_text",
+      "label": "_text()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "code",
-      "norm_label": "field()",
+      "norm_label": "_text()",
       "source_file": "core/boq_import.py",
-      "source_location": "L60"
+      "source_location": "L36"
     },
     {
       "id": "core_boq_import_to_float",
@@ -3697,11 +3697,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "code",
       "norm_label": "_to_float()",
       "source_file": "core/boq_import.py",
-      "source_location": "L35"
+      "source_location": "L40"
     },
     {
       "id": "static_progress_tracker",
@@ -4563,7 +4563,7 @@
       "label": "boq_import.py",
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "code",
       "norm_label": "boq_import.py",
       "source_file": "core/boq_import.py",
@@ -4571,25 +4571,25 @@
     },
     {
       "id": "core_boq_import_rationale_1",
-      "label": "Parses a tab-separated BOQ progress-tracker export (Item / Item Description /\u2026",
+      "label": "Parses a Consolidated BOQ workbook (.xlsx) into the rows needed to populate a\u2026",
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "rationale",
-      "norm_label": "parses a tab-separated boq progress-tracker export (item / item description /...",
+      "norm_label": "parses a consolidated boq workbook (.xlsx) into the rows needed to populate a...",
       "source_file": "core/boq_import.py",
       "source_location": "L1"
     },
     {
-      "id": "core_boq_import_rationale_46",
-      "label": "Returns (week_labels, rows). Raises ValueError if the file doesn't look like a\u2026",
+      "id": "core_boq_import_rationale_50",
+      "label": "Returns (week_labels, rows) \u2014 week_labels is always empty. Raises ValueError if\u2026",
       "_origin": "ast",
       "community": 9,
-      "community_name": "parse",
+      "community_name": "boq_import.py",
       "file_type": "rationale",
-      "norm_label": "returns (week_labels, rows). raises valueerror if the file doesn't look like a...",
+      "norm_label": "returns (week_labels, rows) \u2014 week_labels is always empty. raises valueerror if...",
       "source_file": "core/boq_import.py",
-      "source_location": "L46"
+      "source_location": "L50"
     }
   ],
   "links": [
@@ -4662,7 +4662,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L491",
+      "source_location": "L488",
       "weight": 1.0
     },
     {
@@ -4686,7 +4686,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L460",
+      "source_location": "L457",
       "weight": 1.0
     },
     {
@@ -4758,7 +4758,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L513",
+      "source_location": "L510",
       "weight": 1.0
     },
     {
@@ -4782,7 +4782,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L475",
+      "source_location": "L472",
       "weight": 1.0
     },
     {
@@ -4818,7 +4818,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L416",
+      "source_location": "L413",
       "weight": 1.0
     },
     {
@@ -4830,7 +4830,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L419",
+      "source_location": "L416",
       "weight": 1.0
     },
     {
@@ -4842,7 +4842,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L420",
+      "source_location": "L417",
       "weight": 1.0
     },
     {
@@ -4854,7 +4854,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L421",
+      "source_location": "L418",
       "weight": 1.0
     },
     {
@@ -4866,7 +4866,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L422",
+      "source_location": "L419",
       "weight": 1.0
     },
     {
@@ -4878,7 +4878,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L433",
+      "source_location": "L430",
       "weight": 1.0
     },
     {
@@ -4890,7 +4890,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L436",
+      "source_location": "L433",
       "weight": 1.0
     },
     {
@@ -4902,7 +4902,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L437",
+      "source_location": "L434",
       "weight": 1.0
     },
     {
@@ -4914,7 +4914,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L441",
+      "source_location": "L438",
       "weight": 1.0
     },
     {
@@ -4926,7 +4926,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L442",
+      "source_location": "L439",
       "weight": 1.0
     },
     {
@@ -4950,7 +4950,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L406",
+      "source_location": "L403",
       "weight": 1.0
     },
     {
@@ -4962,7 +4962,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L410",
+      "source_location": "L407",
       "weight": 1.0
     },
     {
@@ -4998,7 +4998,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L481",
+      "source_location": "L478",
       "weight": 1.0
     },
     {
@@ -5022,7 +5022,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L453",
+      "source_location": "L450",
       "weight": 1.0
     },
     {
@@ -5094,7 +5094,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L467",
+      "source_location": "L464",
       "weight": 1.0
     },
     {
@@ -5118,7 +5118,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L526",
+      "source_location": "L523",
       "weight": 1.0
     },
     {
@@ -5154,7 +5154,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L497",
+      "source_location": "L494",
       "weight": 1.0
     },
     {
@@ -5178,7 +5178,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L540",
+      "source_location": "L537",
       "weight": 1.0
     },
     {
@@ -5190,7 +5190,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L545",
+      "source_location": "L542",
       "weight": 1.0
     },
     {
@@ -5202,7 +5202,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L563",
+      "source_location": "L560",
       "weight": 1.0
     },
     {
@@ -5214,7 +5214,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.py",
-      "source_location": "L568",
+      "source_location": "L565",
       "weight": 1.0
     },
     {
@@ -5255,6 +5255,18 @@
     },
     {
       "source": "core_boq_import_parse",
+      "target": "core_boq_import_text",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "core/boq_import.py",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "core_boq_import_parse",
       "target": "core_boq_import_to_float",
       "relation": "calls",
       "_origin": "ast",
@@ -5262,7 +5274,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "core/boq_import.py",
-      "source_location": "L73",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "core_boq_import_to_float",
+      "target": "core_boq_import_text",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "core/boq_import.py",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -9526,18 +9550,6 @@
       "weight": 1.0
     },
     {
-      "source": "core_boq_import_parse",
-      "target": "core_boq_import_parse_field",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "core/boq_import.py",
-      "source_location": "L60",
-      "weight": 1.0
-    },
-    {
       "source": "core_docx_filler_wad_prepare_wad_data",
       "target": "core_docx_filler_wad_prepare_wad_data_formatted_row",
       "relation": "contains",
@@ -9642,7 +9654,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L484",
+      "source_location": "L481",
       "weight": 1.0
     },
     {
@@ -9666,7 +9678,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L456",
+      "source_location": "L453",
       "weight": 1.0
     },
     {
@@ -9738,7 +9750,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L511",
+      "source_location": "L508",
       "weight": 1.0
     },
     {
@@ -9762,7 +9774,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L473",
+      "source_location": "L470",
       "weight": 1.0
     },
     {
@@ -9798,7 +9810,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L414",
+      "source_location": "L411",
       "weight": 1.0
     },
     {
@@ -9810,7 +9822,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L431",
+      "source_location": "L428",
       "weight": 1.0
     },
     {
@@ -9858,7 +9870,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L479",
+      "source_location": "L476",
       "weight": 1.0
     },
     {
@@ -9882,7 +9894,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L451",
+      "source_location": "L448",
       "weight": 1.0
     },
     {
@@ -9954,7 +9966,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L463",
+      "source_location": "L460",
       "weight": 1.0
     },
     {
@@ -9978,7 +9990,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L517",
+      "source_location": "L514",
       "weight": 1.0
     },
     {
@@ -10014,7 +10026,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L494",
+      "source_location": "L491",
       "weight": 1.0
     },
     {
@@ -10038,7 +10050,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L532",
+      "source_location": "L529",
       "weight": 1.0
     },
     {
@@ -10050,7 +10062,7 @@
       "confidence_score": 1.0,
       "context": "decorator",
       "source_file": "app.py",
-      "source_location": "L559",
+      "source_location": "L556",
       "weight": 1.0
     },
     {
@@ -10924,7 +10936,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L415",
+      "source_location": "L412",
       "weight": 1.0
     },
     {
@@ -10935,7 +10947,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L432",
+      "source_location": "L429",
       "weight": 1.0
     },
     {
@@ -10946,7 +10958,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L452",
+      "source_location": "L449",
       "weight": 1.0
     },
     {
@@ -10957,7 +10969,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L457",
+      "source_location": "L454",
       "weight": 1.0
     },
     {
@@ -10968,7 +10980,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L464",
+      "source_location": "L461",
       "weight": 1.0
     },
     {
@@ -10979,7 +10991,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L474",
+      "source_location": "L471",
       "weight": 1.0
     },
     {
@@ -10990,7 +11002,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L480",
+      "source_location": "L477",
       "weight": 1.0
     },
     {
@@ -11001,7 +11013,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L485",
+      "source_location": "L482",
       "weight": 1.0
     },
     {
@@ -11012,7 +11024,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L495",
+      "source_location": "L492",
       "weight": 1.0
     },
     {
@@ -11023,7 +11035,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L512",
+      "source_location": "L509",
       "weight": 1.0
     },
     {
@@ -11034,7 +11046,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L518",
+      "source_location": "L515",
       "weight": 1.0
     },
     {
@@ -11045,7 +11057,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L533",
+      "source_location": "L530",
       "weight": 1.0
     },
     {
@@ -11056,7 +11068,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.py",
-      "source_location": "L560",
+      "source_location": "L557",
       "weight": 1.0
     },
     {
@@ -11094,13 +11106,24 @@
     },
     {
       "source": "core_boq_import",
+      "target": "core_boq_import_text",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "core/boq_import.py",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "core_boq_import",
       "target": "core_boq_import_to_float",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/boq_import.py",
-      "source_location": "L35",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -11111,7 +11134,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/boq_import.py",
-      "source_location": "L45",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -13986,14 +14009,14 @@
       "weight": 1.0
     },
     {
-      "source": "core_boq_import_rationale_46",
+      "source": "core_boq_import_rationale_50",
       "target": "core_boq_import_parse",
       "relation": "rationale_for",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "core/boq_import.py",
-      "source_location": "L46",
+      "source_location": "L50",
       "weight": 1.0
     },
     {
@@ -14589,5 +14612,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "88301f84c6c98312a7d0b98fe2caec954e1b522f"
+  "built_at_commit": "b159c9bbdb38a50539bf0ec26015d818dbcf5e5f"
 }

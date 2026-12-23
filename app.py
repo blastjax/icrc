@@ -396,14 +396,11 @@ def api_import_progress(project_id):
     file = request.files.get("file")
     if file is None or not file.filename:
         return jsonify({"error": "No file uploaded"}), 400
+    if not file.filename.lower().endswith(".xlsx"):
+        return jsonify({"error": "Only Excel (.xlsx) BOQ files are accepted"}), 400
 
     try:
-        text = file.read().decode("utf-8-sig")
-    except UnicodeDecodeError:
-        return jsonify({"error": "Could not read the file as text (expected a tab-separated export)"}), 400
-
-    try:
-        week_labels, rows = boq_import.parse(text)
+        week_labels, rows = boq_import.parse(file.read())
     except ValueError as exc:
         return jsonify({"error": str(exc)}), 400
 

@@ -1,101 +1,118 @@
-"""Parses a tab-separated BOQ progress-tracker export (Item / Item
-Description / Unit / Suggested Quantity / % Project Cost / Week N Progress %
-...) into the rows and week labels needed to populate a project's tracker.
+"""Parses a Consolidated BOQ workbook (.xlsx) into the rows needed to
+populate a project's progress tracker.
 
-Real exports like this tend to have quirks this has to tolerate:
-  - An extra blank column trails each "Week N Progress %" header (a merged-
-    cell leftover from the spreadsheet) — every other week column is ignored.
-  - The date-range sub-header ("17 July to 23 July") isn't in its own row;
-    it's crammed into the week columns of what is otherwise the first
-    category's data row. That row is scanned for wherever its week-column
-    cells look like text rather than a number, and those become the week
-    labels; the row itself is still parsed normally (its Item/Description
-    still becomes a category).
-  - Category/subcategory header rows leave Unit, Suggested Quantity, and
-    % Project Cost blank — that blank-ness is what marks a row as a header
-    rather than a leaf item (not the code's shape).
-  - A leaf item can have a blank code (seen when it's nested under a
-    sub-subcategory the source sheet didn't give its own column for); it's
-    given a synthetic code derived from the nearest preceding header so it
-    still sorts next to its siblings.
+Expected layout (first sheet):
+  - A few title rows (Project:, Location:, ...) above the header — skipped.
+  - Header row: Item | Item Description | Unit | Suggested Quantity |
+    Unit Cost | Total Cost. Found by its first two cells, not its position.
+  - Category rows (bare-letter code, e.g. "B") and subcategory rows (e.g.
+    "B1") leave Unit and Suggested Quantity blank — that blank-ness is what
+    marks a row as a header rather than a leaf item.
+  - An item whose description spans several rows has its Item cell merged
+    down over them; those extra rows are folded into its description.
+  - A "TOTAL, PHP" row ends the table; everything below it (the per-category
+    summary) is ignored.
+
+% Project Cost isn't in the BOQ, so each item's is its Total Cost as a share
+of the grand total (0 everywhere while the BOQ is still blank). The BOQ has
+no weeks either — those are added in the tracker afterwards.
 """
 
 from __future__ import annotations
 
+import io
 import re
+
+from openpyxl import load_workbook
 
 LEVEL_CATEGORY = 0
 LEVEL_SUBCATEGORY = 1
 LEVEL_ITEM = 2
 
-_WEEK_HEADER_RE = re.compile(r"week\s*\d+", re.I)
 _BARE_LETTER_CODE_RE = re.compile(r"^[A-Za-z]+$")
+_HEADER_SCAN_ROWS = 30
 
 
-def _to_float(value: str) -> float | None:
-    value = value.strip().replace(",", "")
-    if not value:
-        return None
-    try:
+def _text(value) -> str:
+    return "" if value is None else str(value).strip()
+
+
+def _to_float(value) -> float | None:
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
         return float(value)
+    try:
+        return float(_text(value).replace(",", ""))
     except ValueError:
         return None
 
 
-def parse(text: str) -> tuple[list[str], list[dict]]:
-    """Returns (week_labels, rows). Raises ValueError if the file doesn't
-    look like a BOQ export at all (no recognizable header)."""
-    lines = [ln for ln in text.splitlines() if ln.strip() != ""]
-    if not lines:
-        raise ValueError("File is empty")
+def parse(data: bytes) -> tuple[list[str], list[dict]]:
+    """Returns (week_labels, rows) — week_labels is always empty. Raises
+    ValueError if the file isn't a readable workbook or has no BOQ header."""
+    try:
+        # data_only: formula cells (Total Cost = D*E) come back as their last
+        # computed value rather than the formula text.
+        ws = load_workbook(io.BytesIO(data), data_only=True).worksheets[0]
+    except Exception as exc:
+        raise ValueError("Could not read the file as an Excel workbook (.xlsx)") from exc
 
-    header = lines[0].split("\t")
-    week_cols = [i for i, cell in enumerate(header) if _WEEK_HEADER_RE.search(cell)]
-    if not week_cols:
-        raise ValueError('No "Week N Progress %" columns found in the header row')
+    header_row = next(
+        (
+            r for r in range(1, min(ws.max_row, _HEADER_SCAN_ROWS) + 1)
+            if _text(ws.cell(r, 1).value).lower() == "item"
+            and _text(ws.cell(r, 2).value).lower().startswith("item description")
+        ),
+        None,
+    )
+    if header_row is None:
+        raise ValueError('No "Item / Item Description" header row found')
 
-    week_labels = ["" for _ in week_cols]
+    # Row -> anchor row, for rows under a vertically merged Item cell.
+    continuation_of = {}
+    for rng in ws.merged_cells.ranges:
+        if rng.min_col == 1 and rng.max_row > rng.min_row:
+            for r in range(rng.min_row + 1, rng.max_row + 1):
+                continuation_of[r] = rng.min_row
+
     raw_rows = []
+    by_sheet_row = {}
+    for r, cells in enumerate(ws.iter_rows(min_row=header_row + 1, max_col=6, values_only=True), start=header_row + 1):
+        code, description, unit, quantity, unit_cost, total_cost = cells
+        code, description, unit = _text(code), _text(description), _text(unit)
 
-    def field(fields: list[str], i: int) -> str:
-        return fields[i].strip() if i < len(fields) else ""
+        if not code and (description.upper().startswith("TOTAL") or unit.upper().startswith("TOTAL")):
+            break
 
-    for line in lines[1:]:
-        fields = line.split("\t")
-        code = field(fields, 0)
-        description = field(fields, 1)
-        unit = field(fields, 2)
-        quantity_str = field(fields, 3)
-        cost_str = field(fields, 4)
-        week_values = [field(fields, i) for i in week_cols]
-
-        non_empty = [v for v in week_values if v]
-        looks_like_date_row = bool(non_empty) and all(_to_float(v) is None for v in non_empty)
-        if looks_like_date_row:
-            for idx, v in enumerate(week_values):
-                if v:
-                    week_labels[idx] = v
-            week_values = ["" for _ in week_values]
-
-        if not any([code, description, unit, quantity_str, cost_str] + week_values):
+        anchor = by_sheet_row.get(continuation_of.get(r))
+        if anchor is not None:
+            if description:
+                anchor["description"] += "\n" + description
             continue
 
-        raw_rows.append(
-            {
-                "code": code,
-                "description": description,
-                "unit": unit,
-                "quantity_str": quantity_str,
-                "cost_str": cost_str,
-                "week_values": week_values,
-            }
-        )
+        quantity = _to_float(quantity)
+        if not any([code, description, unit]) and quantity is None:
+            continue
+
+        total = _to_float(total_cost)
+        if total is None:
+            unit_cost = _to_float(unit_cost)
+            total = quantity * unit_cost if quantity is not None and unit_cost is not None else 0.0
+
+        raw = {"code": code, "description": description, "unit": unit, "quantity": quantity, "total": total}
+        raw_rows.append(raw)
+        by_sheet_row[r] = raw
+
+    if not raw_rows:
+        raise ValueError("No BOQ rows found under the header")
+
+    leaves = [raw for raw in raw_rows if raw["unit"] or raw["quantity"] is not None]
+    grand_total = sum(raw["total"] for raw in leaves)
 
     rows = []
     last_header_code = ""
     blank_code_counter = 0
     for raw in raw_rows:
-        is_leaf = bool(raw["unit"]) or bool(raw["quantity_str"]) or bool(raw["cost_str"])
+        is_leaf = bool(raw["unit"]) or raw["quantity"] is not None
         code = raw["code"]
 
         if not is_leaf:
@@ -114,11 +131,51 @@ def parse(text: str) -> tuple[list[str], list[dict]]:
                 "code": code,
                 "description": raw["description"],
                 "unit": raw["unit"] if is_leaf else "",
-                "suggested_quantity": _to_float(raw["quantity_str"]) or 0,
-                "project_cost_percent": _to_float(raw["cost_str"]) or 0,
+                "suggested_quantity": (raw["quantity"] or 0) if is_leaf else 0,
+                "project_cost_percent": raw["total"] / grand_total * 100 if is_leaf and grand_total else 0,
                 "level": level,
-                "week_values": [_to_float(v) or 0 for v in raw["week_values"]] if is_leaf else [0] * len(week_cols),
+                "week_values": [],
             }
         )
 
-    return week_labels, rows
+    return [], rows
+
+
+if __name__ == "__main__":
+    # Self-check: python -m core.boq_import
+    from openpyxl import Workbook
+
+    wb = Workbook()
+    ws = wb.active
+    ws.append(["Project:", "Test"])
+    ws.append([])
+    ws.append(["Item", "Item Description", "Unit", "Suggested Quantity", "Unit Cost (PHP)", "Total Cost (PHP)"])
+    ws.append(["A", "GENERAL"])
+    ws.append(["A1", "Mobilization", "lump sum", 1, 300, 300])
+    ws.append(["B", "POWER"])
+    ws.append(["B1", "Electrical Works: long scope text"])
+    ws.append(["B1.1", "PP-MDP", "set", 1, 100, None])  # no cached total -> D*E
+    ws.append([None, "Main: 100AT"])
+    ws.append([None, "Branch: 60AT"])
+    ws.merge_cells("A8:A10")
+    ws.append([None, None, "TOTAL, PHP", None, None, 400])
+    ws.append(["A", "GENERAL", 300])  # summary block — must be ignored
+    buf = io.BytesIO()
+    wb.save(buf)
+
+    weeks, rows = parse(buf.getvalue())
+    assert weeks == []
+    assert [(r["code"], r["level"]) for r in rows] == [
+        ("A", 0), ("A1", 2), ("B", 0), ("B1", 1), ("B1.1", 2)
+    ], rows
+    assert rows[4]["description"] == "PP-MDP\nMain: 100AT\nBranch: 60AT"
+    assert rows[1]["project_cost_percent"] == 75 and rows[4]["project_cost_percent"] == 25
+    assert rows[3]["unit"] == "" and rows[3]["suggested_quantity"] == 0
+
+    for bad in (b"not a workbook", b""):
+        try:
+            parse(bad)
+            raise AssertionError("expected ValueError")
+        except ValueError:
+            pass
+    print("ok")

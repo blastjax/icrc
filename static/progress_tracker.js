@@ -1019,7 +1019,7 @@
   // ---- Upload BOQ file ----
   // Replaces this project's entire tracker (categories, subcategories,
   // items, weeks, and progress entries) with what's parsed from the file —
-  // see boq_import.py for the expected tab-separated format.
+  // see boq_import.py for the expected .xlsx BOQ layout.
 
   importBtn.addEventListener("click", () => importInput.click());
 

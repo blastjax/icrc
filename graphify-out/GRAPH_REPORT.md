@@ -1,17 +1,17 @@
-# Graph Report - icrc  (2026-11-04)
+# Graph Report - icrc  (2026-12-23)
 
 ## Corpus Check
-- 18 files · ~24,621 words
+- 18 files · ~24,851 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 7 file(s) not represented in the graph (top: (none) 4, .spec 1, .bat 1)
 
 ## Summary
-- 388 nodes · 862 edges · 15 communities
+- 388 nodes · 864 edges · 15 communities
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 19 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `88301f84`
+- Built from commit: `b159c9bb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,7 +24,7 @@
 - html-to-image.js
 - _Cursor
 - wad.js
-- parse
+- boq_import.py
 - ICRC Contract Generator
 - number-to-words.js
 - progress_tracker_projects.js
@@ -92,9 +92,9 @@ Nodes (5): _Cursor, Mimics sqlite3.Row: supports both row[0] and row["col"], and
 Cohesion: 0.23
 Nodes (9): addEntryBtn, addEntryRow(), applyPerDiemRule(), entriesContainer, entryRows(), entryTemplate, limitNote, updateAddButtonState() (+1 more)
 
-### Community 9 - "parse"
-Cohesion: 0.40
-Nodes (4): parse(), Parses a tab-separated BOQ progress-tracker export (Item / Item Description /…, Returns (week_labels, rows). Raises ValueError if the file doesn't look like a…, _to_float()
+### Community 9 - "boq_import.py"
+Cohesion: 0.53
+Nodes (5): parse(), Parses a Consolidated BOQ workbook (.xlsx) into the rows needed to populate a…, Returns (week_labels, rows) — week_labels is always empty. Raises ValueError if…, _text(), _to_float()
 
 ### Community 10 - "ICRC Contract Generator"
 Cohesion: 0.25
@@ -118,7 +118,7 @@ Nodes (10): el(), exec(), fileIcon(), recipients(), render(), renderAttachments(
 
 ## Knowledge Gaps
 - **12 isolated node(s):** `ONES`, `TENS`, `entriesContainer`, `entryTemplate`, `addEntryBtn` (+7 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 80 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 79 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_

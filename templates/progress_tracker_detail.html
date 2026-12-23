@@ -18,7 +18,7 @@
         <button type="button" class="btn-primary" id="pt-add-week-btn">+ Add Week</button>
         <button type="button" class="btn-secondary" id="pt-show-all-weeks-btn" hidden>Show all weeks</button>
         <button type="button" class="btn-secondary" id="pt-import-btn">Upload BOQ File</button>
-        <input type="file" id="pt-import-input" accept=".txt,.tsv,.csv" hidden />
+        <input type="file" id="pt-import-input" accept=".xlsx" hidden />
         <a class="btn-secondary" href="{{ url_for('api_export_progress_excel', project_id=project.id) }}">Export Excel</a>
         <button type="button" class="btn-secondary" id="pt-export-pdf-btn">Export PDF</button>
         <button type="button" class="btn-secondary pt-delete-project-btn" id="pt-delete-project-btn">Delete Project</button>
